@@ -5,9 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Services — Nexora Global</title>
   <meta name="description" content="Explore Nexora Global's enterprise services: AV Solutions, ELV Systems, ICT Infrastructure, Smart Automation, Security Systems, Golf Simulators, and Acoustic Fit-Out in the UAE.">
-  <meta name="description" content="Explore our extensive catalog of AV Solutions, security ELV Systems, and enterprise-grade ICT networking architectures.">
   <!-- Core CSS -->
-  <link rel="stylesheet" href="css/style.css?v=5.9">
+  <link rel="stylesheet" href="css/style.css?v=7.0">
 </head>
 <body>
 
@@ -22,7 +21,7 @@
     <div class="container">
       <a href="index.html" class="logo-link" aria-label="Nexora Global">
         <div class="logo-img-wrapper">
-          <img src="logo/nexora-logo.png" alt="Nexora Global" class="site-logo">
+          <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
         </div>
       </a>
       
@@ -30,7 +29,7 @@
         <ul class="nav-menu">
           <li><a href="index.html" class="nav-link">Home</a></li>
           <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="services.html" class="nav-link active">Services</a></li>
           <li><a href="amc.html" class="nav-link">AMC Services</a></li>
           <li><a href="contact.html" class="nav-link">Contact Us</a></li>
         </ul>
@@ -57,18 +56,18 @@
       <div class="services-hub-diagram fade-up-trigger">
         <svg viewBox="0 0 600 150" width="100%" height="150" fill="none" xmlns="http://www.w3.org/2000/svg">
           <!-- Hub line paths that draw on scroll -->
-          <path class="hub-line hub-line-av" d="M 300,85 L 120,85" stroke="var(--accent-teal)" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
-          <path class="hub-line hub-line-elv" d="M 300,85 L 300,25" stroke="var(--accent-blue)" stroke-width="2.5" stroke-dasharray="60" stroke-dashoffset="60"/>
-          <path class="hub-line hub-line-ict" d="M 300,85 L 480,85" stroke="var(--accent-teal)" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
+          <path class="hub-line hub-line-av" d="M 300,85 L 120,85" stroke="#5636C5" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
+          <path class="hub-line hub-line-elv" d="M 300,85 L 300,25" stroke="#285DBB" stroke-width="2.5" stroke-dasharray="60" stroke-dashoffset="60"/>
+          <path class="hub-line hub-line-ict" d="M 300,85 L 480,85" stroke="#5636C5" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
 
           <!-- Nodes that fade in once lines complete -->
-          <circle cx="120" cy="85" r="9" class="hub-node hub-node-av" fill="#0F62FE" opacity="0" filter="drop-shadow(0 0 8px #0F62FE)"/>
-          <circle cx="300" cy="25" r="9" class="hub-node hub-node-elv" fill="#78A9FF" opacity="0" filter="drop-shadow(0 0 8px #78A9FF)"/>
-          <circle cx="480" cy="85" r="9" class="hub-node hub-node-ict" fill="#0F62FE" opacity="0" filter="drop-shadow(0 0 8px #0F62FE)"/>
+          <circle cx="120" cy="85" r="9" class="hub-node hub-node-av" fill="#5636C5" opacity="0"/>
+          <circle cx="300" cy="25" r="9" class="hub-node hub-node-elv" fill="#285DBB" opacity="0"/>
+          <circle cx="480" cy="85" r="9" class="hub-node hub-node-ict" fill="#5636C5" opacity="0"/>
 
           <!-- Center Master Hub Node -->
-          <circle cx="300" cy="85" r="15" class="hub-center" fill="url(#servicesHubGradient)" filter="drop-shadow(0 0 12px rgba(15, 98, 254, 0.8))"/>
-          <circle cx="300" cy="85" r="8" fill="var(--bg-dark)"/>
+          <circle cx="300" cy="85" r="15" class="hub-center" fill="url(#servicesHubGradient)"/>
+          <circle cx="300" cy="85" r="8" fill="#000000"/>
 
           <!-- Node Labels -->
           <text x="120" y="115" text-anchor="middle" class="hub-node-text text-av">AV SOLUTIONS</text>
@@ -77,8 +76,8 @@
 
           <defs>
             <linearGradient id="servicesHubGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#0F62FE"/>
-              <stop offset="100%" stop-color="#78A9FF"/>
+              <stop offset="0%" stop-color="#5636C5"/>
+              <stop offset="100%" stop-color="#285DBB"/>
             </linearGradient>
           </defs>
         </svg>
@@ -123,7 +122,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: High-Definition LED Control Room Video Wall Display]</span>
                     <img src="images/service-av-videowall.jpg" alt="Video Wall Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -147,7 +145,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Auditorium Laser Projection Setup with Ambient Light Rejecting Screen]</span>
                     <img src="images/service-av-projectors.jpg" alt="Projectors and Screens" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -171,7 +168,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Immersive Curved Indoor LED Panel Array]</span>
                     <img src="images/service-av-led.jpg" alt="LED Displays" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -195,7 +191,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: High-Fidelity Acoustic Ceiling Speaker Node]</span>
                     <img src="images/service-av-bgm.jpg" alt="BGM Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -219,7 +214,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: EN54-Certified Voice Alarm System Control Racks]</span>
                     <img src="images/service-av-pa.jpg" alt="Public Address" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -299,12 +293,12 @@
           <!-- Animated Fiber Line (GSAP target) -->
           <div class="ict-network-svg-container">
             <svg width="100%" height="100%" viewBox="0 0 1000 1100" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="ict-network-line" d="M 500,50 L 500,180 L 200,280 L 200,420 L 800,520 L 800,660 L 200,760 L 200,900 L 500,1050" stroke="url(#ictLineGradient)" stroke-width="2.5" stroke-linecap="round" filter="drop-shadow(0 0 8px #0F62FE)"/>
+              <path class="ict-network-line" d="M 500,50 L 500,180 L 200,280 L 200,420 L 800,520 L 800,660 L 200,760 L 200,900 L 500,1050" stroke="url(#ictLineGradient)" stroke-width="2.5" stroke-linecap="round"/>
               <defs>
                 <linearGradient id="ictLineGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#0F62FE"/>
-                  <stop offset="50%" stop-color="#78A9FF"/>
-                  <stop offset="100%" stop-color="#0F62FE"/>
+                  <stop offset="0%" stop-color="#5636C5"/>
+                  <stop offset="50%" stop-color="#285DBB"/>
+                  <stop offset="100%" stop-color="#5636C5"/>
                 </linearGradient>
               </defs>
             </svg>
@@ -324,10 +318,10 @@
               <div class="ict-visual-panel">
                 <div class="glass-card ict-visual-node">
                   <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="20" cy="50" r="6" fill="#0F62FE"/>
-                    <circle cx="80" cy="20" r="6" fill="#78A9FF"/>
-                    <circle cx="80" cy="80" r="6" fill="#78A9FF"/>
-                    <path d="M 20,50 Q 50,20 80,20 M 20,50 Q 50,80 80,80" stroke="var(--accent-teal)" stroke-width="2" fill="none"/>
+                    <circle cx="20" cy="50" r="6" fill="#5636C5"/>
+                    <circle cx="80" cy="20" r="6" fill="#285DBB"/>
+                    <circle cx="80" cy="80" r="6" fill="#285DBB"/>
+                    <path d="M 20,50 Q 50,20 80,20 M 20,50 Q 50,80 80,80" stroke="#5636C5" stroke-width="2" fill="none"/>
                   </svg>
                 </div>
               </div>
@@ -344,9 +338,9 @@
               <div class="ict-visual-panel">
                 <div class="glass-card ict-visual-node">
                   <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="8" fill="#0F62FE"/>
-                    <circle cx="50" cy="50" r="25" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-dasharray="3"/>
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="var(--accent-teal)" stroke-width="1.5"/>
+                    <circle cx="50" cy="50" r="8" fill="#5636C5"/>
+                    <circle cx="50" cy="50" r="25" fill="none" stroke="#285DBB" stroke-width="1.5" stroke-dasharray="3"/>
+                    <circle cx="50" cy="50" r="40" fill="none" stroke="#5636C5" stroke-width="1.5"/>
                   </svg>
                 </div>
               </div>
@@ -363,12 +357,12 @@
               <div class="ict-visual-panel">
                 <div class="glass-card ict-visual-node">
                   <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="15" y="15" width="70" height="20" fill="none" stroke="var(--accent-teal)" stroke-width="1.5" rx="2"/>
-                    <rect x="15" y="40" width="70" height="20" fill="none" stroke="var(--accent-teal)" stroke-width="1.5" rx="2"/>
-                    <rect x="15" y="65" width="70" height="20" fill="none" stroke="var(--accent-teal)" stroke-width="1.5" rx="2"/>
-                    <circle cx="30" cy="25" r="3" fill="#78A9FF"/>
-                    <circle cx="30" cy="50" r="3" fill="#78A9FF"/>
-                    <circle cx="30" cy="75" r="3" fill="#78A9FF"/>
+                    <rect x="15" y="15" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
+                    <rect x="15" y="40" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
+                    <rect x="15" y="65" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
+                    <circle cx="30" cy="25" r="3" fill="#285DBB"/>
+                    <circle cx="30" cy="50" r="3" fill="#285DBB"/>
+                    <circle cx="30" cy="75" r="3" fill="#285DBB"/>
                   </svg>
                 </div>
               </div>
@@ -385,19 +379,19 @@
               <div class="ict-visual-panel">
                 <div class="glass-card ict-visual-node">
                   <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="12" width="50" height="76" rx="4" fill="none" stroke="var(--accent-teal)" stroke-width="2"/>
-                    <line x1="25" y1="28" x2="75" y2="28" stroke="var(--accent-blue)" stroke-width="1.5"/>
-                    <line x1="25" y1="44" x2="75" y2="44" stroke="var(--accent-blue)" stroke-width="1.5"/>
-                    <line x1="25" y1="60" x2="75" y2="60" stroke="var(--accent-blue)" stroke-width="1.5"/>
-                    <line x1="25" y1="76" x2="75" y2="76" stroke="var(--accent-blue)" stroke-width="1.5"/>
-                    <circle cx="33" cy="20" r="2.5" fill="#0F62FE"/>
-                    <circle cx="43" cy="20" r="2.5" fill="#78A9FF"/>
-                    <circle cx="33" cy="36" r="2.5" fill="#0F62FE"/>
-                    <circle cx="43" cy="36" r="2.5" fill="#78A9FF"/>
-                    <circle cx="33" cy="52" r="2.5" fill="#0F62FE"/>
-                    <circle cx="43" cy="52" r="2.5" fill="#78A9FF"/>
-                    <circle cx="33" cy="68" r="2.5" fill="#0F62FE"/>
-                    <circle cx="43" cy="68" r="2.5" fill="#78A9FF"/>
+                    <rect x="25" y="12" width="50" height="76" rx="4" fill="none" stroke="#5636C5" stroke-width="2"/>
+                    <line x1="25" y1="28" x2="75" y2="28" stroke="#285DBB" stroke-width="1.5"/>
+                    <line x1="25" y1="44" x2="75" y2="44" stroke="#285DBB" stroke-width="1.5"/>
+                    <line x1="25" y1="60" x2="75" y2="60" stroke="#285DBB" stroke-width="1.5"/>
+                    <line x1="25" y1="76" x2="75" y2="76" stroke="#285DBB" stroke-width="1.5"/>
+                    <circle cx="33" cy="20" r="2.5" fill="#5636C5"/>
+                    <circle cx="43" cy="20" r="2.5" fill="#285DBB"/>
+                    <circle cx="33" cy="36" r="2.5" fill="#5636C5"/>
+                    <circle cx="43" cy="36" r="2.5" fill="#285DBB"/>
+                    <circle cx="33" cy="52" r="2.5" fill="#5636C5"/>
+                    <circle cx="43" cy="52" r="2.5" fill="#285DBB"/>
+                    <circle cx="33" cy="68" r="2.5" fill="#5636C5"/>
+                    <circle cx="43" cy="68" r="2.5" fill="#285DBB"/>
                   </svg>
                 </div>
               </div>
@@ -427,7 +421,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Centralized Building Automation Dashboard and Analytics Control Interface]</span>
                     <img src="images/service-automation-bms.jpg" alt="Building Management Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -451,7 +444,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Modern Smart Home Controller showing environmental controls]</span>
                     <img src="images/service-automation-home.jpg" alt="Smart Home Automation" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -475,7 +467,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Premium Smart Thermostat and Wall Keypad Array]</span>
                     <img src="images/service-automation-lighting.jpg" alt="Lighting & Climate Control" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -505,7 +496,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[Electromechanical Control Facility with Low-Voltage Panels and BMS Telemetry]</span>
                     <img src="images/service-automation-electromechanical.jpg" alt="Electromechanical, Control & AMC" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -583,7 +573,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Luxury Home Cinema Room with Dolby Atmos Sound &amp; Laser Projection]</span>
                     <img src="images/service-specialized-cinema.jpg" alt="Home Cinema Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -607,7 +596,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Collaborative Smart Classroom Setup with Interactive Touchscreens]</span>
                     <img src="images/service-specialized-classroom.jpg" alt="Smart Classrooms" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -631,7 +619,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[AI Graphic: Modern Enterprise Videoconferencing Huddle Space Setup]</span>
                     <img src="images/service-specialized-video.jpg" alt="Video Conferencing Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -661,7 +648,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[Luxury Indoor Golf Simulator Bay with 4K Impact Screen &amp; Launch Monitor]</span>
                     <img src="images/service-specialized-golf.jpg" alt="Professional Golf Simulator Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -692,7 +678,6 @@
                 </div>
                 <div class="mockup-body">
                   <div class="mockup-img-placeholder">
-                    <span>[Modern Acoustic Wall Paneling and Interior Fit-Out in Luxury Boardroom]</span>
                     <img src="images/service-specialized-fitout.jpg" alt="Acoustic & Interior Fit-Out Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
                   </div>
                 </div>
@@ -707,39 +692,44 @@
   </section>
 
   <!-- ============ FINAL CTA ============ -->
-  <section class="section final-cta" style="border-top: 1px solid var(--border-subtle); padding: 80px 0; background: rgba(15, 98, 254, 0.02);">
-    <div class="container final-cta-content" style="display: flex; justify-content: space-between; align-items: center; gap: 40px; text-align: left;">
-      <div>
-        <h2 class="final-cta-title" style="margin-top: 0; margin-bottom: 12px; font-size: 2rem;">Ready to Build Smarter Spaces?</h2>
-        <p style="color: var(--text-muted); font-size: 1rem; margin: 0;">Let's discuss how we can help you with the right technology solutions.</p>
-      </div>
-      <div style="display: flex; gap: 16px;">
-        <a href="contact.html" class="btn btn-primary"><span>Get a Free Consultation</span> <i data-lucide="arrow-right"></i></a>
-        <a href="contact.html" class="btn btn-outline">Contact Us</a>
+  <section class="section final-cta" style="border-top: 1px solid #242424;">
+    <div class="container">
+      <div class="final-cta-card final-cta-content">
+        <div>
+          <h2 class="final-cta-title">Ready to Build Smarter Spaces?</h2>
+          <p class="final-cta-desc">Let's discuss how we can help you with the right technology solutions.</p>
+        </div>
+        <div class="final-cta-actions">
+          <a href="contact.html" class="btn btn-primary"><span>Get a Free Consultation</span> <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
+          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="logo-link footer-brand-logo" aria-label="Nexora Global">
             <div class="logo-img-wrapper">
-              <img src="logo/nexora-logo.png" alt="Nexora Global" class="site-logo">
+              <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
             </div>
           </a>
-          <p>Professional systems integration services across Dubai and the UAE. AV Solutions, security ELV Systems, and business-grade ICT architectures.</p>
-          <div class="footer-socials">
-            <a href="#" class="social-btn" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#" class="social-btn" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg></a>
-            <a href="#" class="social-btn" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+          <p class="footer-brand-tagline">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
+          <!-- DEMO SOCIAL LINKS — centralized in js/site-config.js -->
+          <div class="footer-socials" aria-label="Social Media">
+            <a href="#linkedin-demo" data-site-social="linkedin" class="social-btn" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#instagram-demo" data-site-social="instagram" class="social-btn" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#facebook-demo" data-site-social="facebook" class="social-btn" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#x-demo" data-site-social="x" class="social-btn" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#youtube-demo" data-site-social="youtube" class="social-btn" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
           </div>
         </div>
 
         <div class="footer-column">
-          <h4>Sitemap</h4>
+          <h4>Quick Links</h4>
           <ul class="footer-links">
             <li class="footer-link"><a href="index.html">Home</a></li>
             <li class="footer-link"><a href="about.html">About Us</a></li>
@@ -755,17 +745,21 @@
             <li class="footer-link"><a href="services.html?tab=av">AV Solutions</a></li>
             <li class="footer-link"><a href="services.html?tab=elv">ELV Systems</a></li>
             <li class="footer-link"><a href="services.html?tab=ict">ICT Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=automation">Smart Automation</a></li>
             <li class="footer-link"><a href="services.html?tab=specialized">Specialized Solutions</a></li>
+            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
           </ul>
         </div>
 
         <div class="footer-column">
-          <h4>AMC Services</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="amc.html">Preventive Maintenance</a></li>
-            <li class="footer-link"><a href="amc.html">Corrective Upkeep</a></li>
-            <li class="footer-link"><a href="amc.html">24/7 SLA Support</a></li>
+          <h4>Contact</h4>
+          <ul class="footer-links footer-contact-list">
+            <!-- CONFIRMED PHONE & WHATSAPP -->
+            <li class="footer-link"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
+            <li class="footer-link"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+            <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
+            <li class="footer-link"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
+            <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
+            <li class="footer-link"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
           </ul>
         </div>
       </div>
@@ -784,9 +778,10 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/main.js?v=5.9"></script>
-  <script src="js/animations.js?v=5.9"></script>
-  <script src="js/services.js?v=5.9"></script>
+  <script src="js/site-config.js?v=7.0"></script>
+  <script src="js/main.js?v=7.0"></script>
+  <script src="js/animations.js?v=7.0"></script>
+  <script src="js/services.js?v=7.0"></script>
   <script>
     lucide.createIcons();
   </script>

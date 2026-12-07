@@ -346,109 +346,69 @@ function initRevealAnimations() {
       const title = sec.querySelector('.section-title');
       const header = sec.querySelector('.solutions-header, .about-section-header, .section-header');
       
-      // Filter out solution-card, pricing-card and spotlight elements from general section timeline
-      const cards = Array.from(sec.querySelectorAll('.bento-card, .about-bento-card, .glass-card, .usp-item, .reveal-card, .fade-up-trigger, .industry-card, .amc-benefit-card, .horizon-tag-card'))
-        .filter(c => !c.closest('.amc-spotlight-panel'));
+      // Collect cards excluding spotlight elements (animated cleanly once per section)
+      const cards = Array.from(sec.querySelectorAll('.solution-card, .bento-card, .about-bento-card, .glass-card, .usp-item, .reveal-card, .fade-up-trigger, .industry-card, .amc-benefit-card, .horizon-tag-card'))
+        .filter((el, idx, arr) => arr.indexOf(el) === idx && !el.closest('.amc-spotlight-panel'));
 
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: sec,
-          start: 'top 85%',
+          start: 'top 86%',
           toggleActions: 'play none none none'
         }
       });
 
-      // 1. Animate header elements
+      // 1. Restrained architectural header reveal
       const headerElements = [];
-      if (badge) headerElements.push(badge);
-      if (title) headerElements.push(title);
-      if (header) headerElements.push(header);
+      if (header) {
+        headerElements.push(header);
+      } else {
+        if (badge) headerElements.push(badge);
+        if (title) headerElements.push(title);
+      }
 
       if (headerElements.length > 0) {
         tl.fromTo(headerElements,
-          { opacity: 0, y: 30 },
-          { opacity: 1, y: 0, duration: 0.75, ease: 'power3.out', stagger: 0.08 }
+          { opacity: 0, y: 18 },
+          { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out', stagger: 0.06, clearProps: 'transform' }
         );
       }
 
-      // 2. Premium stagger reveal cards and widgets (fade, translate, and scale)
+      // 2. Smooth restrained card stagger (no aggressive 3D tilt or scale pop)
       if (cards.length > 0) {
         tl.fromTo(cards,
-          { opacity: 0, y: 40, scale: 0.96 },
-          { opacity: 1, y: 0, scale: 1, duration: 0.85, ease: 'power4.out', stagger: 0.07 },
-          headerElements.length > 0 ? '-=0.4' : '0'
+          { opacity: 0, y: 22 },
+          { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out', stagger: 0.06, clearProps: 'transform' },
+          headerElements.length > 0 ? '-=0.35' : '0'
         );
       } else if (headerElements.length === 0) {
-        // Fallback for simple sections with no headers or cards
-        // Only run if it's not the container of amc-spotlight-panel, which we animate customly below
         if (!sec.querySelector('.amc-spotlight-panel')) {
           tl.fromTo(sec,
-            { opacity: 0, y: 35 },
-            { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }
+            { opacity: 0, y: 20 },
+            { opacity: 1, y: 0, duration: 0.65, ease: 'power3.out', clearProps: 'transform' }
           );
         }
       }
     });
 
-    // 3. 3D Perspective Reveal for Solution and Pricing Cards
-    const solutionCards = document.querySelectorAll('.solution-card, .pricing-card, .service-detail-card');
-    solutionCards.forEach(card => {
-      gsap.fromTo(card,
-        {
-          opacity: 0,
-          y: 60,
-          rotationX: 12,
-          transformPerspective: 1000,
-          transformOrigin: "top center",
-          scale: 0.95
-        },
+    // 3. Restrained Reveal for AMC Spotlight panel
+    const amcSpotlight = document.querySelector('.amc-spotlight-panel');
+    if (amcSpotlight) {
+      gsap.fromTo(amcSpotlight,
+        { opacity: 0, y: 24 },
         {
           opacity: 1,
           y: 0,
-          rotationX: 0,
-          scale: 1,
-          duration: 0.95,
+          duration: 0.75,
           ease: 'power3.out',
+          clearProps: 'transform',
           scrollTrigger: {
-            trigger: card,
-            start: 'top 88%',
+            trigger: amcSpotlight,
+            start: 'top 86%',
             toggleActions: 'play none none none'
           }
         }
       );
-    });
-
-    // 4. Convergence Split Reveal for AMC Spotlight panel
-    const amcSpotlight = document.querySelector('.amc-spotlight-panel');
-    if (amcSpotlight) {
-      const amcImg = amcSpotlight.querySelector('.amc-spotlight-img-box');
-      const amcContent = amcSpotlight.querySelector('.amc-spotlight-content');
-      
-      const amcTl = gsap.timeline({
-        scrollTrigger: {
-          trigger: amcSpotlight,
-          start: 'top 85%',
-          toggleActions: 'play none none none'
-        }
-      });
-      
-      amcTl.fromTo(amcSpotlight,
-        { opacity: 0, y: 55 },
-        { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }
-      );
-      
-      if (amcImg && amcContent) {
-        amcTl.fromTo(amcImg,
-          { opacity: 0, x: -60 },
-          { opacity: 1, x: 0, duration: 0.95, ease: 'power4.out' },
-          '-=0.45'
-        );
-        amcTl.fromTo(amcContent,
-          { opacity: 0, x: 60 },
-          { opacity: 1, x: 0, duration: 0.95, ease: 'power4.out' },
-          '-=0.95'
-        );
-      }
     }
 
     // Handle standalone fade-ups outside sections
