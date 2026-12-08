@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us — Nexora Global</title>
   <meta name="description" content="Get in touch with Nexora Global. Inquire about AV, ELV, and ICT integration services or request an AMC maintenance estimate.">
-  <link rel="stylesheet" href="css/style.css?v=8.0">
+  <link rel="stylesheet" href="css/style.css?v=10.1">
 </head>
 <body>
 
   <!-- ============ GLOBAL HEADER ============ -->
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container container--wide header-inner">
       <a href="index.html" class="brand-link" aria-label="Nexora Global">
         <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo">
       </a>
 
       <nav aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
-          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
-          <li class="nav-item"><a href="amc.html" class="nav-link">AMC Services</a></li>
-          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact Us</a></li>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="amc.html" class="nav-link">AMC Services</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -55,53 +55,50 @@
   <main>
 
     <!-- ============ CONTACT HERO ============ -->
-    <section class="page-hero" style="padding-bottom: 48px;">
+    <section class="inner-hero inner-hero--centered" style="padding-bottom: 44px;">
       <div class="container">
-        <span class="eyebrow">Get in Touch</span>
-        <h1 class="display-xl" style="margin-bottom: 20px;">
-          Let's Build
-          <span class="hero-headline-accent">Something Great</span>
-        </h1>
-        <p class="lead-copy" style="max-width: 560px;">
+        <span class="section-kicker hero-enter" style="--enter-delay: 0.04s;">Get in Touch</span>
+        <h1 class="display-hero hero-enter" style="--enter-delay: 0.14s;">Let's Build <span class="text-luminous">Something Great</span></h1>
+        <p class="lead-copy hero-enter" style="--enter-delay: 0.26s;">
           Tell us about your project. Our team will get back to you within 24 hours.
         </p>
       </div>
     </section>
 
     <!-- ============ CONTACT DIRECTORY & ENQUIRY STUDIO ============ -->
-    <section class="band" style="padding-top: clamp(48px, 6vw, 80px);">
+    <section class="section" style="padding-top: 24px;">
       <div class="container">
-        <div class="contact-editorial-grid">
+        <div class="contact-grid-layout">
 
-          <!-- Left: Direct Contact Directory -->
-          <div class="contact-directory reveal-up">
+          <!-- Left: Hairlined Contact Directory -->
+          <div class="contact-directory">
             <!-- CONFIRMED PHONE & WHATSAPP -->
-            <div class="contact-channel">
-              <span class="contact-channel-label">Phone / WhatsApp</span>
-              <a href="tel:+971507562756" data-site-phone class="contact-channel-value">+971 50 756 2756</a>
-              <div class="contact-channel-sub">
-                <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer" class="editorial-link">
-                  <span>Chat on WhatsApp</span>
-                  <i data-lucide="arrow-right"></i>
-                </a>
+            <div class="contact-info-row reveal-up">
+              <span class="contact-info-label">Phone / WhatsApp</span>
+              <div>
+                <a href="tel:+971507562756" data-site-phone class="contact-info-val">+971 50 756 2756</a>
               </div>
+              <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer" class="contact-whatsapp-pill">
+                <i data-lucide="message-circle"></i>
+                <span>Chat on WhatsApp</span>
+              </a>
             </div>
 
             <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
-            <div class="contact-channel">
-              <span class="contact-channel-label">Email</span>
-              <a href="mailto:info@nexoraglobal.example" data-site-email class="contact-channel-value">info@nexoraglobal.example</a>
+            <div class="contact-info-row reveal-up">
+              <span class="contact-info-label">Email</span>
+              <a href="mailto:info@nexoraglobal.example" data-site-email class="contact-info-val">info@nexoraglobal.example</a>
             </div>
 
             <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
-            <div class="contact-channel">
-              <span class="contact-channel-label">Office Address</span>
-              <p data-site-address class="contact-channel-value" style="font-size: 1.05rem;">Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</p>
+            <div class="contact-info-row reveal-up">
+              <span class="contact-info-label">Office Address</span>
+              <span data-site-address class="contact-info-val" style="font-size: 1.02rem; color: var(--text-body);">Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span>
             </div>
 
             <!-- DEMO SOCIAL MEDIA LINKS (centralized in js/site-config.js) -->
-            <div class="contact-channel">
-              <span class="contact-channel-label">Social Media</span>
+            <div class="contact-info-row reveal-up">
+              <span class="contact-info-label" style="margin-bottom: 14px;">Social Media</span>
               <div class="social-links" aria-label="Social Media">
                 <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
                 <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
@@ -112,8 +109,8 @@
             </div>
           </div>
 
-          <!-- Right: Enquiry Form -->
-          <div class="contact-form-panel reveal-up">
+          <!-- Right: Enquiry Studio Form -->
+          <div class="contact-form-box reveal-up">
             <h2>Send a Message</h2>
 
             <form id="nexora-contact-form">
@@ -161,7 +158,7 @@
 
               <button type="submit" class="btn btn-primary" style="width: 100%;">
                 <span>Submit Enquiry</span>
-                <i data-lucide="arrow-right"></i>
+                <i data-lucide="send"></i>
               </button>
 
               <p class="form-backend-note">
@@ -175,8 +172,8 @@
 
         </div>
 
-        <!-- Full-Width Monochrome Architectural Map -->
-        <div class="contact-map-band reveal-up">
+        <!-- Business Bay Monochrome Map -->
+        <div class="contact-map-frame reveal-up">
           <iframe
             title="Business Bay, Dubai Map (Demo Location)"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14441.482041553874!2d55.2602089!3d25.1850095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f682def25f457%3A0x3dd4c4097970950e!2sBusiness%20Bay%20-%20Dubai!5e0!3m2!1sen!2sae!4v1718873000000!5m2!1sen!2sae"
@@ -193,14 +190,13 @@
 
   <!-- ============ GLOBAL FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container">
+    <div class="container container--wide">
       <div class="footer-grid">
         <div>
           <a href="index.html" class="brand-link" aria-label="Nexora Global">
             <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo" style="height: 28px;">
           </a>
           <p class="footer-brand-desc">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
-          <!-- DEMO SOCIAL LINKS — centralized in js/site-config.js -->
           <div class="social-links" aria-label="Social Media">
             <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
             <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
@@ -237,9 +233,7 @@
           <ul class="footer-contact-list">
             <li class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
             <li class="footer-contact-item"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
-            <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
             <li class="footer-contact-item"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
-            <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
             <li class="footer-contact-item"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
           </ul>
         </div>
@@ -256,9 +250,9 @@
   </footer>
 
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/site-config.js?v=8.0"></script>
-  <script src="js/main.js?v=8.0"></script>
-  <script src="js/animations.js?v=8.0"></script>
+  <script src="js/site-config.js?v=10.1"></script>
+  <script src="js/main.js?v=10.1"></script>
+  <script src="js/animations.js?v=10.1"></script>
   <script>
     if (typeof lucide !== 'undefined') lucide.createIcons();
     window.addEventListener('DOMContentLoaded', () => {

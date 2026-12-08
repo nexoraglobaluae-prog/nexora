@@ -120,13 +120,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // 6. Hero Scroll Cue
-  const scrollCue = document.querySelector('.hero-scroll-cue');
+  const scrollCue = document.querySelector('.hero-scroll-anchor, .hero-scroll-cue');
   if (scrollCue) {
     scrollCue.addEventListener('click', () => {
-      const nextBand = document.querySelector('main .band');
-      if (nextBand) {
+      const target = document.querySelector('#solutions, main .section, main .band');
+      if (target) {
         window.scrollTo({
-          top: nextBand.offsetTop - 70,
+          top: target.offsetTop - 70,
           behavior: 'smooth'
         });
       }
@@ -162,5 +162,119 @@ document.addEventListener('DOMContentLoaded', () => {
         statusBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
     });
+  }
+
+  // 9. Featured Work Custom Video Showcase Controller
+  const workFrame = document.getElementById('featured-work-frame');
+  const workVideo = document.getElementById('featured-work-video');
+  const workOverlay = document.getElementById('featured-work-overlay');
+  const workPlayBtn = document.getElementById('featured-work-play');
+  const workDuration = document.getElementById('work-video-duration');
+  const workFallback = document.getElementById('featured-work-fallback');
+  const workRetryBtn = document.getElementById('featured-work-retry');
+
+  if (workFrame && workVideo && workOverlay) {
+    // Keep native controls hidden only while custom overlay is active (progressive enhancement)
+    workVideo.controls = false;
+
+    const formatTime = (sec) => {
+      if (!Number.isFinite(sec) || sec <= 0) return '0:45';
+      const total = Math.round(sec);
+      const mins = Math.floor(total / 60);
+      const rem = total % 60;
+      return `${mins}:${String(rem).padStart(2, '0')}`;
+    };
+
+    const syncDuration = () => {
+      if (workDuration && Number.isFinite(workVideo.duration) && workVideo.duration > 0) {
+        workDuration.textContent = formatTime(workVideo.duration);
+      }
+    };
+
+    if (workVideo.readyState >= 1) {
+      syncDuration();
+    } else {
+      workVideo.addEventListener('loadedmetadata', syncDuration);
+    }
+
+    const showFallback = () => {
+      if (workFallback) workFallback.hidden = false;
+      workFrame.classList.remove('is-playing');
+      workVideo.controls = false;
+    };
+
+    const startPlayback = () => {
+      if (workFallback) workFallback.hidden = true;
+      workVideo.controls = true;
+      workFrame.classList.add('is-playing');
+
+      const playPromise = workVideo.play();
+      if (playPromise && typeof playPromise.catch === 'function') {
+        playPromise.catch((err) => {
+          // Ignore benign AbortError if user immediately pauses; show fallback on real media failure
+          if (err && err.name !== 'AbortError' && workVideo.error) {
+            showFallback();
+          }
+        });
+      }
+    };
+
+    workOverlay.addEventListener('click', (e) => {
+      e.preventDefault();
+      startPlayback();
+    });
+
+    if (workPlayBtn) {
+      workPlayBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        startPlayback();
+      });
+    }
+
+    workVideo.addEventListener('play', () => {
+      if (workFallback) workFallback.hidden = true;
+      workVideo.controls = true;
+      workFrame.classList.add('is-playing');
+    });
+
+    workVideo.addEventListener('ended', () => {
+      workFrame.classList.remove('is-playing');
+      workVideo.controls = false;
+      try {
+        workVideo.currentTime = 0;
+      } catch (_) {
+        // Ignore seek errors on some mobile browsers
+      }
+    });
+
+    // Catch terminal media failure on last <source> or <video>
+    const sources = workVideo.querySelectorAll('source');
+    const lastSource = sources[sources.length - 1];
+    if (lastSource) {
+      lastSource.addEventListener('error', showFallback);
+    }
+    workVideo.addEventListener('error', showFallback);
+
+    if (workRetryBtn) {
+      workRetryBtn.addEventListener('click', () => {
+        if (workFallback) workFallback.hidden = true;
+        workVideo.load();
+        startPlayback();
+      });
+    }
+
+    // Automatically pause playback if the showcase scrolls completely out of view
+    if ('IntersectionObserver' in window) {
+      const videoVisObserver = new IntersectionObserver(
+        (entries) => {
+          if (!entries[0].isIntersecting && !workVideo.paused) {
+            workVideo.pause();
+          }
+        },
+        { threshold: 0 }
+      );
+      videoVisObserver.observe(workFrame);
+    }
   }
 });

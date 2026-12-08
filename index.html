@@ -5,24 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nexora Global — Systems Integrator &amp; AV, ELV, ICT Solutions</title>
   <meta name="description" content="Nexora Global is a UAE-based premium system integrator delivering advanced AV Solutions, ELV Systems, ICT Solutions, and Annual Maintenance Contracts (AMC).">
-  <link rel="stylesheet" href="css/style.css?v=8.0">
+  <link rel="stylesheet" href="css/style.css?v=10.1">
 </head>
 <body>
 
   <!-- ============ GLOBAL HEADER ============ -->
   <header class="site-header">
-    <div class="container header-inner">
+    <div class="container container--wide header-inner">
       <a href="index.html" class="brand-link" aria-label="Nexora Global">
         <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo">
       </a>
 
       <nav aria-label="Primary Navigation">
         <ul class="nav-list">
-          <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
-          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
-          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
-          <li class="nav-item"><a href="amc.html" class="nav-link">AMC Services</a></li>
-          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="amc.html" class="nav-link">AMC Services</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
         </ul>
       </nav>
 
@@ -35,7 +35,7 @@
     </div>
   </header>
 
-  <!-- Mobile Full-Screen Editorial Drawer -->
+  <!-- Mobile Drawer -->
   <div class="mobile-drawer" aria-label="Mobile Navigation">
     <nav class="mobile-nav-links">
       <a href="index.html" class="active"><span>Home</span><span class="m-idx">01</span></a>
@@ -55,369 +55,415 @@
 
   <main>
 
-    <!-- ============ 01. CINEMATIC ARCHITECTURAL HERO ============ -->
-    <section class="hero-editorial">
-      <!-- Full-bleed edge-to-edge architectural photography (no card box) -->
-      <div class="hero-media" aria-hidden="true">
-        <img src="images/service-specialized-fitout.jpg" alt="">
-      </div>
+    <!-- ============ 01. CENTERED LUMINOUS HERO + FLOWING MESH WAVE ============ -->
+    <section class="hero-luminous">
+      <div class="hero-ambient-layer" aria-hidden="true"></div>
+      <canvas id="hero-mesh-canvas" aria-hidden="true"></canvas>
 
-      <div class="container hero-inner">
-        <div class="hero-headline-block">
-          <span class="eyebrow">SYSTEMS INTEGRATION SPECIALISTS</span>
-          <h1 class="display-xl">
-            Powering
-            <span class="hero-headline-accent">Intelligent Environments</span>
+      <div class="container">
+        <div class="hero-center-content">
+          <div class="eyebrow-tag hero-enter" style="--enter-delay: 0.04s;">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>SYSTEMS INTEGRATION SPECIALISTS</span>
+          </div>
+
+          <h1 class="display-hero hero-enter" style="--enter-delay: 0.14s;">
+            Powering <span class="text-luminous">Intelligent Environments</span>
           </h1>
-        </div>
 
-        <div class="hero-footer-bar">
-          <p class="hero-description">
+          <p class="hero-center-desc hero-enter" style="--enter-delay: 0.26s;">
             Leading systems integrator specializing in AV Solutions, ELV Systems, ICT Infrastructure, Security Systems, and Smart Automation for modern commercial and residential developments.
           </p>
 
-          <div class="hero-cta-group">
-            <a href="services.html" class="btn btn-primary">
+          <div class="hero-cta-row hero-enter" style="--enter-delay: 0.38s;">
+            <a href="services.html" class="btn btn-luminous">
               <span>Explore Solutions</span>
               <i data-lucide="arrow-right"></i>
             </a>
-            <a href="contact.html" class="btn btn-outline">
+            <a href="contact.html" class="btn btn-dark">
+              <i data-lucide="phone-call"></i>
               <span>Get in Touch</span>
             </a>
           </div>
-
-          <button type="button" class="hero-scroll-cue" style="background: none; border: none;" aria-label="Scroll to Solutions">
-            <span class="hero-scroll-line" aria-hidden="true"></span>
-            <span>Scroll</span>
-          </button>
         </div>
       </div>
+
+      <button type="button" class="hero-scroll-anchor" aria-label="Scroll to Solutions">
+        <span>Scroll</span>
+        <i data-lucide="chevron-down"></i>
+      </button>
     </section>
 
-    <!-- ============ 02. OUR SOLUTIONS — VARIED EDITORIAL COMPOSITION ============ -->
-    <section class="band">
+    <!-- ============ 02. CAPABILITIES STRIP ============ -->
+    <div class="capabilities-strip" aria-label="Core Technology Disciplines">
+      <div class="container container--wide">
+        <div class="capabilities-row">
+          <a href="services.html?tab=av" class="capability-item">AV Solutions</a>
+          <span class="capability-sep" aria-hidden="true">/</span>
+          <a href="services.html?tab=elv" class="capability-item">ELV Systems</a>
+          <span class="capability-sep" aria-hidden="true">/</span>
+          <a href="services.html?tab=ict" class="capability-item">ICT Infrastructure</a>
+          <span class="capability-sep" aria-hidden="true">/</span>
+          <a href="services.html?tab=automation" class="capability-item">Smart Automation</a>
+          <span class="capability-sep" aria-hidden="true">/</span>
+          <a href="services.html?tab=security" class="capability-item">Security Systems</a>
+          <span class="capability-sep" aria-hidden="true">/</span>
+          <a href="services.html?tab=specialized" class="capability-item">Specialized Solutions</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 03. OUR SOLUTIONS — DARK ARCHITECTURAL CARDS WITH POINTER SPOTLIGHT ============ -->
+    <section id="solutions" class="section section--ambient-violet">
       <div class="container">
-        <div class="section-intro reveal-up">
-          <div>
-            <span class="eyebrow">Our Solutions</span>
-            <h2 class="display-lg">End-to-End Technology Solutions</h2>
-          </div>
+        <div class="section-header-center reveal-up">
+          <span class="section-kicker">Our Solutions</span>
+          <h2 class="display-section">End-to-End <span class="text-light-weight">Technology Solutions</span></h2>
           <p class="lead-copy">
             From immersive audio-visual experiences to robust security systems and future-ready networks, we provide everything you need under one roof.
           </p>
         </div>
 
-        <!-- Featured Lead Solution: 01 AV Solutions -->
-        <article class="solution-feature reveal-up">
-          <div class="solution-feature-media">
-            <img src="images/service-av-videowall.jpg" alt="AV Solutions — Integrated LED Video Wall Operations Center">
-          </div>
-          <div class="solution-feature-body">
-            <div>
-              <span class="index-num">01 / FEATURED DISCIPLINE</span>
-              <h3 class="display-md" style="margin: 14px 0 14px;">AV Solutions</h3>
-              <p>Innovative audio-visual designs that inspire and engage.</p>
-              <ul class="solution-spec-list">
-                <li>Digital Signage &amp; Video Walls</li>
-                <li>Background Music (BGM) Systems</li>
-                <li>Smart Public Address (PA)</li>
-                <li>Immersive AV Control Systems</li>
-              </ul>
-            </div>
-            <div>
-              <a href="services.html?tab=av" class="editorial-link">
-                <span>Explore AV Solutions</span>
-                <i data-lucide="arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </article>
+        <div class="solutions-platform-grid">
 
-        <!-- Asymmetric Photographic Pair: 02 ELV Systems & 03 ICT Infrastructure -->
-        <div class="solution-asymmetric-pair">
-          <article class="editorial-piece reveal-up">
-            <div class="editorial-piece-media editorial-piece-media--wide">
-              <img src="images/service-elv.jpg" alt="ELV Systems — Integrated Control Console" loading="lazy">
+          <!-- 01. AV Solutions -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="monitor"></i></div>
+            <h3 class="platform-card-title">AV Solutions</h3>
+            <p class="platform-card-desc">Innovative audio-visual designs that inspire and engage.</p>
+            <ul class="platform-card-bullets">
+              <li>Digital Signage &amp; Video Walls</li>
+              <li>Background Music (BGM) Systems</li>
+              <li>Smart Public Address (PA)</li>
+              <li>Immersive AV Control Systems</li>
+            </ul>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=av" class="inline-link"><span>Explore AV Solutions</span><i data-lucide="arrow-right"></i></a>
             </div>
-            <div class="editorial-piece-head">
-              <h3 class="heading-sm">ELV Systems</h3>
-              <span class="index-num">02</span>
-            </div>
-            <p style="margin-bottom: 18px;">Extra Low Voltage integrations that keep your facility modern and managed.</p>
-            <ul class="solution-spec-list">
+          </article>
+
+          <!-- 02. ELV Systems -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="shield-check"></i></div>
+            <h3 class="platform-card-title">ELV Systems</h3>
+            <p class="platform-card-desc">Extra Low Voltage integrations that keep your facility modern and managed.</p>
+            <ul class="platform-card-bullets">
               <li>Automatic Gate Barriers &amp; LPR</li>
               <li>High-Definition Intercom Systems</li>
               <li>Queue &amp; Visitor Management</li>
               <li>Interactive Payment Kiosks</li>
             </ul>
-            <a href="services.html?tab=elv" class="editorial-link">
-              <span>Explore ELV Systems</span>
-              <i data-lucide="arrow-right"></i>
-            </a>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=elv" class="inline-link"><span>Explore ELV Systems</span><i data-lucide="arrow-right"></i></a>
+            </div>
           </article>
 
-          <article class="editorial-piece reveal-up">
-            <div class="editorial-piece-media editorial-piece-media--tall">
-              <img src="images/service-ict.jpg" alt="ICT Infrastructure — Enterprise Server Racks and Fiber Cabling" loading="lazy">
-            </div>
-            <div class="editorial-piece-head">
-              <h3 class="heading-sm">ICT Infrastructure</h3>
-              <span class="index-num">03</span>
-            </div>
-            <p style="margin-bottom: 18px;">Enterprise-grade connectivity networks designed for high performance.</p>
-            <ul class="solution-spec-list">
+          <!-- 03. ICT Infrastructure -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="network"></i></div>
+            <h3 class="platform-card-title">ICT Infrastructure</h3>
+            <p class="platform-card-desc">Enterprise-grade connectivity networks designed for high performance.</p>
+            <ul class="platform-card-bullets">
               <li>Structured Cabling (Cat6A / Fiber)</li>
               <li>High-Density Enterprise Wi-Fi</li>
               <li>Secure Switching &amp; Routing</li>
               <li>Custom Mounting, Enclosures &amp; Racks</li>
             </ul>
-            <a href="services.html?tab=ict" class="editorial-link">
-              <span>Explore ICT Infrastructure</span>
-              <i data-lucide="arrow-right"></i>
-            </a>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=ict" class="inline-link"><span>Explore ICT Infrastructure</span><i data-lucide="arrow-right"></i></a>
+            </div>
           </article>
+
+          <!-- 04. Smart Automation -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="cpu"></i></div>
+            <h3 class="platform-card-title">Smart Automation</h3>
+            <p class="platform-card-desc">Advanced home and building automation systems for centralized control.</p>
+            <ul class="platform-card-bullets">
+              <li>Centralized Smart Lighting &amp; Climate</li>
+              <li>Building Management Systems (BMS)</li>
+              <li>Electromechanical, Control &amp; AMC</li>
+              <li>Energy Management Systems</li>
+            </ul>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=automation" class="inline-link"><span>Explore Smart Automation</span><i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- 05. Security Systems -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="shield"></i></div>
+            <h3 class="platform-card-title">Security Systems</h3>
+            <p class="platform-card-desc">Certified security infrastructure delivering total peace of mind.</p>
+            <ul class="platform-card-bullets">
+              <li>Enterprise IP CCTV Surveillance</li>
+              <li>Biometric Access Control</li>
+              <li>ANPR &amp; Vehicle Tracking</li>
+              <li>24/7 Security Control Integration</li>
+            </ul>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=security" class="inline-link"><span>Explore Security Systems</span><i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <!-- 06. Specialized Solutions -->
+          <article class="platform-card reveal-up">
+            <div class="platform-card-icon"><i data-lucide="tv"></i></div>
+            <h3 class="platform-card-title">Specialized Solutions</h3>
+            <p class="platform-card-desc">Bespoke technological integrations tailored to specific experiences.</p>
+            <ul class="platform-card-bullets">
+              <li>Professional Golf Simulators &amp; TrackMan</li>
+              <li>Acoustic &amp; Interior Fit-Out Solutions</li>
+              <li>Bespoke Home Cinema &amp; Private Theaters</li>
+              <li>Smart Classrooms &amp; Video Conferencing</li>
+            </ul>
+            <div class="platform-card-footer">
+              <a href="services.html?tab=specialized" class="inline-link"><span>Explore Specialized Solutions</span><i data-lucide="arrow-right"></i></a>
+            </div>
+          </article>
+
         </div>
+      </div>
+    </section>
 
-        <!-- Interactive Architectural Index + Sticky Photography Stage: 04, 05, 06 -->
-        <div class="solutions-interactive-split reveal-up">
-          <div class="solutions-index-list">
+    <!-- ============ 04. FEATURED WORK — REAL NEXORA PROJECT VIDEO SHOWCASE ============ -->
+    <section id="featured-work" class="work-showcase-section" aria-labelledby="featured-work-heading">
+      <div class="fading-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="work-showcase-grid">
 
-            <!-- 04 Smart Automation -->
-            <article class="solution-index-row is-active" data-stage-target="automation" data-stage-title="Smart Automation" data-stage-num="04 / 06">
-              <div class="solution-mobile-thumb">
-                <img src="images/service-automation.jpg" alt="Smart Automation" loading="lazy">
-              </div>
-              <div class="solution-index-top">
-                <span class="index-num">04</span>
-                <h3 class="solution-index-title">Smart Automation</h3>
-              </div>
-              <p class="solution-index-desc">Advanced home and building automation systems for centralized control.</p>
-              <ul class="solution-inline-features">
-                <li>Centralized Smart Lighting &amp; Climate</li>
-                <li>Building Management Systems (BMS)</li>
-                <li>Electromechanical, Control &amp; AMC</li>
-                <li>Energy Management Systems</li>
-              </ul>
-              <a href="services.html?tab=automation" class="editorial-link">
-                <span>Explore Smart Automation</span>
-                <i data-lucide="arrow-right"></i>
-              </a>
-            </article>
+          <!-- Left: Art-Directed Editorial Context -->
+          <div class="work-editorial-col reveal-up">
+            <span class="section-kicker">Featured Work</span>
+            <h2 id="featured-work-heading" class="display-section">Our Work <span class="text-light-weight">in Action</span></h2>
+            <p class="lead-copy">
+              Genuine footage from a completed turnkey indoor golf simulator installation — uniting TrackMan launch tracking, high-lumen projection, bespoke acoustic wall and ceiling paneling, hitting turf flooring, and dedicated workstation hardware.
+            </p>
 
-            <!-- 05 Security Systems -->
-            <article class="solution-index-row" data-stage-target="security" data-stage-title="Security Systems" data-stage-num="05 / 06">
-              <div class="solution-mobile-thumb">
-                <img src="images/service-security.jpg" alt="Security Systems" loading="lazy">
-              </div>
-              <div class="solution-index-top">
-                <span class="index-num">05</span>
-                <h3 class="solution-index-title">Security Systems</h3>
-              </div>
-              <p class="solution-index-desc">Certified security infrastructure delivering total peace of mind.</p>
-              <ul class="solution-inline-features">
-                <li>Enterprise IP CCTV Surveillance</li>
-                <li>Biometric Access Control</li>
-                <li>ANPR &amp; Vehicle Tracking</li>
-                <li>24/7 Security Control Integration</li>
-              </ul>
-              <a href="services.html?tab=security" class="editorial-link">
-                <span>Explore Security Systems</span>
-                <i data-lucide="arrow-right"></i>
-              </a>
-            </article>
+            <ul class="work-discipline-list">
+              <li class="work-discipline-item reveal-up"><span class="index-num">01</span><span>TrackMan &amp; Launch Monitor Integration</span></li>
+              <li class="work-discipline-item reveal-up"><span class="index-num">02</span><span>Projection &amp; Impact Screen Calibration</span></li>
+              <li class="work-discipline-item reveal-up"><span class="index-num">03</span><span>Acoustic Paneling &amp; Flooring Fit-Out</span></li>
+            </ul>
 
-            <!-- 06 Specialized Solutions -->
-            <article class="solution-index-row" data-stage-target="specialized" data-stage-title="Specialized Solutions" data-stage-num="06 / 06">
-              <div class="solution-mobile-thumb">
-                <img src="images/service-specialized-golf.jpg" alt="Specialized Solutions" loading="lazy">
-              </div>
-              <div class="solution-index-top">
-                <span class="index-num">06</span>
-                <h3 class="solution-index-title">Specialized Solutions</h3>
-              </div>
-              <p class="solution-index-desc">Bespoke technological integrations tailored to specific experiences.</p>
-              <ul class="solution-inline-features">
-                <li>Professional Golf Simulators &amp; TrackMan</li>
-                <li>Acoustic &amp; Interior Fit-Out Solutions</li>
-                <li>Bespoke Home Cinema &amp; Private Theaters</li>
-                <li>Smart Classrooms &amp; Video Conferencing</li>
-              </ul>
-              <a href="services.html?tab=specialized" class="editorial-link">
+            <div class="work-actions">
+              <a href="services.html?tab=specialized" class="btn btn-primary">
                 <span>Explore Specialized Solutions</span>
                 <i data-lucide="arrow-right"></i>
               </a>
-            </article>
-
+              <a href="contact.html?service=golf_simulators" class="inline-link">
+                <span>Discuss Your Project</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
           </div>
 
-          <aside class="solutions-sticky-stage" aria-label="Solution Photography Preview">
-            <img src="images/service-automation.jpg" alt="Smart Automation" class="stage-image is-active" data-stage-id="automation" loading="lazy">
-            <img src="images/service-security.jpg" alt="Security Systems" class="stage-image" data-stage-id="security" loading="lazy">
-            <img src="images/service-specialized-golf.jpg" alt="Specialized Solutions" class="stage-image" data-stage-id="specialized" loading="lazy">
-            <div class="stage-caption">
-              <span id="stage-caption-title">Smart Automation</span>
-              <span id="stage-caption-num">04 / 06</span>
+          <!-- Right: Monumental Zero-Crop 9:16 Cinema Frame -->
+          <div class="work-cinema-col reveal-up">
+            <div id="featured-work-frame" class="work-video-frame">
+              <video
+                id="featured-work-video"
+                class="work-video-el"
+                poster="work/featured-work-poster.jpg"
+                preload="metadata"
+                playsinline
+                controls
+                aria-label="Nexora Global completed indoor golf simulator installation video"
+              >
+                <source src="work/nexora-work-web.mp4" type="video/mp4">
+                <source src="work/IMG_7788.MP4" type="video/mp4">
+                Your browser does not support embedded HTML5 video. You can
+                <a href="work/nexora-work-web.mp4">open the project video directly</a>.
+              </video>
+
+              <!-- Refined Pre-Playback Poster & Play Trigger -->
+              <div id="featured-work-overlay" class="work-video-overlay">
+                <img
+                  src="work/featured-work-poster.jpg"
+                  alt="Completed indoor TrackMan golf simulator bay engineered by Nexora Global"
+                  class="work-poster-img"
+                  loading="lazy"
+                >
+                <button
+                  type="button"
+                  id="featured-work-play"
+                  class="work-play-btn"
+                  aria-label="Play Featured Work video"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <polygon points="7 4.5 20 12 7 19.5"></polygon>
+                  </svg>
+                </button>
+                <div class="work-overlay-meta">
+                  <span class="work-overlay-label">Completed Installation</span>
+                  <span id="work-video-duration" class="work-overlay-duration">0:45</span>
+                </div>
+              </div>
+
+              <!-- Graceful Fallback if Video Fails to Load -->
+              <div id="featured-work-fallback" class="work-video-fallback" role="alert" hidden>
+                <p>The video preview could not be loaded on this connection.</p>
+                <div class="work-fallback-actions">
+                  <button type="button" id="featured-work-retry" class="btn btn-primary">Retry Playback</button>
+                  <a href="work/nexora-work-web.mp4" class="btn btn-dark" target="_blank" rel="noopener noreferrer">Open Video File</a>
+                </div>
+              </div>
             </div>
-          </aside>
+          </div>
+
         </div>
       </div>
     </section>
 
-    <!-- ============ 03. INDUSTRIES WE SERVE — IMAGE-LED ASYMMETRIC MOSAIC ============ -->
-    <section class="band band--charcoal">
+    <!-- ============ 05. FEATURED ARCHITECTURAL INTERLUDE ============ -->
+    <section class="luminous-showcase-band section--bordered">
+      <div class="fading-grid-bg" aria-hidden="true"></div>
       <div class="container">
-        <div class="section-intro--narrow reveal-up">
-          <span class="eyebrow">Industries We Serve</span>
-          <h2 class="display-lg">Empowering Every Industry</h2>
+        <div class="showcase-duo-stage">
+          <a href="services.html?tab=av" class="showcase-photo-frame media-reveal">
+            <img src="images/service-av-videowall.jpg" alt="Video Wall and Integrated Operations Center" loading="lazy" data-parallax>
+            <div class="showcase-photo-overlay">
+              <span class="showcase-photo-kicker">AV Solutions</span>
+              <span class="showcase-photo-title">Video Wall &amp; Digital Signage</span>
+            </div>
+          </a>
+
+          <a href="services.html?tab=specialized" class="showcase-photo-frame media-reveal">
+            <img src="images/service-specialized-fitout.jpg" alt="Acoustic and Interior Fit-Out Executive Boardroom" loading="lazy" data-parallax>
+            <div class="showcase-photo-overlay">
+              <span class="showcase-photo-kicker">Specialized Solutions</span>
+              <span class="showcase-photo-title">Acoustic &amp; Interior Fit-Out</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05. INDUSTRIES WE SERVE — PHOTO LEAD PAIR + ARCHITECTURAL INDEX ============ -->
+    <section class="section section--bordered section--ambient-blue">
+      <div class="container">
+        <div class="reveal-up" style="margin-bottom: clamp(40px, 5vw, 60px);">
+          <span class="section-kicker">Industries We Serve</span>
+          <h2 class="display-section">Empowering <span class="text-light-weight">Every Industry</span></h2>
         </div>
 
-        <div class="industries-editorial">
-
-          <!-- Row A: Wide Panoramic + Tall Vertical -->
-          <div class="ind-row-asymmetric-a">
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--panoramic">
-                <img src="images/service-av-led.jpg" alt="Commercial Buildings" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">01</span>
-                <h3 class="ind-title">Commercial Buildings</h3>
-              </div>
-              <p class="ind-desc">Public address systems, digital signage kiosks, background music (BGM), and central IP CCTV surveillance control rooms.</p>
-            </article>
-
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--portrait">
-                <img src="images/service-av.jpg" alt="Corporate Offices" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">02</span>
-                <h3 class="ind-title">Corporate Offices</h3>
-              </div>
-              <p class="ind-desc">Smart boardrooms, wireless video conferencing, structured cabling networks, switching infrastructure, and access control.</p>
-            </article>
-          </div>
-
-          <!-- Row B: Compact Vertical + Wide Editorial -->
-          <div class="ind-row-asymmetric-b">
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--square">
-                <img src="images/service-av-bgm.jpg" alt="Hospitality Projects" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">03</span>
-                <h3 class="ind-title">Hospitality Projects</h3>
-              </div>
-              <p class="ind-desc">Integrated guest room automation (GRMS), digital signage, multi-room audio, interactive IPTV, and smart lighting systems.</p>
-            </article>
-
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--panoramic">
-                <img src="images/service-specialized-classroom.jpg" alt="Educational Institutions" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">04</span>
-                <h3 class="ind-title">Educational Institutions</h3>
-              </div>
-              <p class="ind-desc">Smart classrooms, interactive displays, hybrid learning auditoriums, public address systems, and campus switching/Wi-Fi.</p>
-            </article>
-          </div>
-
-          <!-- Row C: Unequal Trio with Varied Proportions -->
-          <div class="ind-row-trio">
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--landscape">
-                <img src="images/service-automation-bms.jpg" alt="Healthcare Facilities" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">05</span>
-                <h3 class="ind-title">Healthcare Facilities</h3>
-              </div>
-              <p class="ind-desc">IP nurse call systems, patient entertainment hubs, secure database switching, and integrated CCTV security monitoring.</p>
-            </article>
-
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--square">
-                <img src="images/service-av-projectors.jpg" alt="Retail Environments" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">06</span>
-                <h3 class="ind-title">Retail Environments</h3>
-              </div>
-              <p class="ind-desc">High-resolution video walls, window projection displays, foot-traffic analytics cameras, and EAS anti-theft gates.</p>
-            </article>
-
-            <article class="ind-item reveal-up">
-              <div class="ind-media ind-media--landscape">
-                <img src="images/service-automation-home.jpg" alt="Residential Developments" loading="lazy">
-              </div>
-              <div class="ind-meta">
-                <span class="index-num">07</span>
-                <h3 class="ind-title">Residential Developments</h3>
-              </div>
-              <p class="ind-desc">Bespoke home cinema design, lighting/climate automation, smart video intercoms, and remote gate barrier control.</p>
-            </article>
-          </div>
-
-          <!-- Row D: Full-Width Architectural Feature Split -->
-          <article class="ind-row-feature-split reveal-up">
-            <div class="ind-media">
-              <img src="images/service-security.jpg" alt="Government and Landmarks" loading="lazy">
-            </div>
-            <div class="ind-feature-text">
-              <span class="index-num">08</span>
-              <h3 class="display-md" style="font-size: clamp(1.5rem, 2.2vw, 2rem);">Government &amp; Landmarks</h3>
-              <p class="ind-desc">High-security access controls, central operations command rooms, redundant network cabling, and robust CCTV grids.</p>
+        <!-- Lead Photographic Pair (01 & 02) -->
+        <div class="industries-lead-pair">
+          <article class="industry-photo-feature media-reveal">
+            <img src="images/service-av-led.jpg" alt="Commercial Buildings" loading="lazy" data-parallax>
+            <div class="industry-photo-content">
+              <span class="index-num">01</span>
+              <h3>Commercial Buildings</h3>
+              <p>Public address systems, digital signage kiosks, background music (BGM), and central IP CCTV surveillance control rooms.</p>
             </div>
           </article>
 
+          <article class="industry-photo-feature media-reveal">
+            <img src="images/service-av.jpg" alt="Corporate Offices" loading="lazy" data-parallax>
+            <div class="industry-photo-content">
+              <span class="index-num">02</span>
+              <h3>Corporate Offices</h3>
+              <p>Smart boardrooms, wireless video conferencing, structured cabling networks, switching infrastructure, and access control.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- 2-Column Architectural Index (03–08) -->
+        <div class="industries-index-grid">
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">03</span>
+            <div>
+              <h3>Hospitality Projects</h3>
+              <p>Integrated guest room automation (GRMS), digital signage, multi-room audio, interactive IPTV, and smart lighting systems.</p>
+            </div>
+          </article>
+
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">04</span>
+            <div>
+              <h3>Educational Institutions</h3>
+              <p>Smart classrooms, interactive displays, hybrid learning auditoriums, public address systems, and campus switching/Wi-Fi.</p>
+            </div>
+          </article>
+
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">05</span>
+            <div>
+              <h3>Healthcare Facilities</h3>
+              <p>IP nurse call systems, patient entertainment hubs, secure database switching, and integrated CCTV security monitoring.</p>
+            </div>
+          </article>
+
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">06</span>
+            <div>
+              <h3>Retail Environments</h3>
+              <p>High-resolution video walls, window projection displays, foot-traffic analytics cameras, and EAS anti-theft gates.</p>
+            </div>
+          </article>
+
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">07</span>
+            <div>
+              <h3>Residential Developments</h3>
+              <p>Bespoke home cinema design, lighting/climate automation, smart video intercoms, and remote gate barrier control.</p>
+            </div>
+          </article>
+
+          <article class="industry-index-row reveal-up">
+            <span class="index-num">08</span>
+            <div>
+              <h3>Government &amp; Landmarks</h3>
+              <p>High-security access controls, central operations command rooms, redundant network cabling, and robust CCTV grids.</p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- ============ 04. WHY CHOOSE US — NUMBERED EDITORIAL STATEMENTS ============ -->
-    <section class="band">
+    <!-- ============ 06. WHY CHOOSE NEXORA — OPEN EDITORIAL SPLIT ============ -->
+    <section class="section section--bordered">
       <div class="container">
-        <div class="why-editorial-grid">
-          <div class="why-sticky-col reveal-up">
-            <span class="eyebrow">Why Choose Us</span>
-            <h2 class="display-lg">The Right Technology Partner for You</h2>
-            <figure class="why-photo-block">
-              <img src="images/why-choose-us.png" alt="Unified Systems Integration Server Rack Architecture" loading="lazy">
-              <figcaption class="why-photo-caption">
+        <div class="why-editorial-split">
+          <div class="why-left reveal-up">
+            <span class="section-kicker">Why Choose Us</span>
+            <h2 class="display-section">The Right Technology <span class="text-light-weight">Partner for You</span></h2>
+            <figure class="why-visual-wrap media-reveal">
+              <img src="images/why-choose-us.png" alt="Unified Systems Integration Infrastructure" loading="lazy" data-parallax>
+              <figcaption class="why-visual-label">
                 <span>Systems Integration Hub</span>
                 <strong>Unified Infrastructure</strong>
               </figcaption>
             </figure>
           </div>
 
-          <div class="why-statements">
-            <article class="why-statement-item reveal-up">
-              <span class="why-big-num">01</span>
+          <div class="why-numbered-list">
+            <article class="why-numbered-row reveal-up">
+              <span class="why-num">01</span>
               <div>
                 <h3>End-to-End Integration</h3>
                 <p>Complete lifecycle coverage from technical design and engineering drawings to installation and final commissioning.</p>
               </div>
             </article>
 
-            <article class="why-statement-item reveal-up">
-              <span class="why-big-num">02</span>
+            <article class="why-numbered-row reveal-up">
+              <span class="why-num">02</span>
               <div>
                 <h3>Certified Engineers</h3>
                 <p>Our engineering team holds premium OEM and industry-wide certifications across AV, security, and building automation.</p>
               </div>
             </article>
 
-            <article class="why-statement-item reveal-up">
-              <span class="why-big-num">03</span>
+            <article class="why-numbered-row reveal-up">
+              <span class="why-num">03</span>
               <div>
                 <h3>Enterprise Standards</h3>
                 <p>We source and integrate certified enterprise-grade hardware, ensuring long-term resilience and compliance.</p>
               </div>
             </article>
 
-            <article class="why-statement-item reveal-up">
-              <span class="why-big-num">04</span>
+            <article class="why-numbered-row reveal-up">
+              <span class="why-num">04</span>
               <div>
                 <h3>Responsive SLAs</h3>
                 <p>Protecting operations with dedicated AMC response times, routine diagnostic inspections, and 24/7 technical support.</p>
@@ -428,23 +474,23 @@
       </div>
     </section>
 
-    <!-- ============ 05. AMC SERVICES — TECHNICAL SPECIFICATION BAND ============ -->
-    <section class="band band--charcoal">
+    <!-- ============ 07. AMC SERVICES — STRUCTURED SPECIFICATION SPLIT ============ -->
+    <section class="section section--bordered section--ambient-blue">
       <div class="container">
-        <div class="amc-editorial-band">
-          <div class="amc-editorial-copy reveal-up">
-            <span class="eyebrow">AMC Services</span>
-            <h2 class="display-lg">Keep Your Systems Running at Their Best</h2>
+        <div class="amc-split-layout">
+          <div class="reveal-up">
+            <span class="section-kicker">AMC Services</span>
+            <h2 class="display-section" style="margin-bottom: 18px;">Keep Your Systems <span class="text-light-weight">Running at Their Best</span></h2>
             <p class="lead-copy">
               Our Annual Maintenance Contracts ensure your systems remain secure, efficient, and always operational, preventing costly system failures before they occur.
             </p>
 
-            <ul class="amc-spec-ledger">
-              <li class="amc-spec-row"><span class="amc-spec-idx">01</span><span>Preventive &amp; Corrective Maintenance</span></li>
-              <li class="amc-spec-row"><span class="amc-spec-idx">02</span><span>Regular System Health Checks &amp; Diagnosis</span></li>
-              <li class="amc-spec-row"><span class="amc-spec-idx">03</span><span>24/7 Support &amp; On-Site Priority Assistance</span></li>
-              <li class="amc-spec-row"><span class="amc-spec-idx">04</span><span>Priority Response SLA Response Commits</span></li>
-              <li class="amc-spec-row"><span class="amc-spec-idx">05</span><span>Cost-effective &amp; Hassle-free Lifecycle Support</span></li>
+            <ul class="amc-spec-list">
+              <li class="amc-spec-item reveal-up"><span class="index-num">01</span><span>Preventive &amp; Corrective Maintenance</span></li>
+              <li class="amc-spec-item reveal-up"><span class="index-num">02</span><span>Regular System Health Checks &amp; Diagnosis</span></li>
+              <li class="amc-spec-item reveal-up"><span class="index-num">03</span><span>24/7 Support &amp; On-Site Priority Assistance</span></li>
+              <li class="amc-spec-item reveal-up"><span class="index-num">04</span><span>Priority Response SLA Response Commits</span></li>
+              <li class="amc-spec-item reveal-up"><span class="index-num">05</span><span>Cost-effective &amp; Hassle-free Lifecycle Support</span></li>
             </ul>
 
             <a href="amc.html" class="btn btn-primary">
@@ -453,27 +499,26 @@
             </a>
           </div>
 
-          <div class="amc-editorial-media reveal-up">
-            <img src="images/amc-spotlight.jpg" alt="Annual Maintenance Contract Field Engineering" loading="lazy">
+          <div class="amc-media-card media-reveal">
+            <img src="images/amc-spotlight.jpg" alt="Annual Maintenance Contract Field Engineering" loading="lazy" data-parallax>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 06. FINAL CTA — MINIMAL CLOSING STATEMENT ============ -->
-    <section class="closing-cta">
+    <!-- ============ 08. LUMINOUS CLOSING CTA ============ -->
+    <section class="luminous-cta-section">
+      <div class="fading-grid-bg" aria-hidden="true"></div>
       <div class="container">
-        <div class="closing-cta-inner reveal-up">
-          <div>
-            <h2 class="display-lg">Ready to Build Smarter Spaces?</h2>
-            <p class="lead-copy">Let's discuss how we can help you with the right technology solutions.</p>
-          </div>
-          <div class="closing-cta-actions">
+        <div class="luminous-cta-inner reveal-up">
+          <h2 class="display-section">Ready to Build <span class="text-luminous">Smarter Spaces?</span></h2>
+          <p class="lead-copy">Let's discuss how we can help you with the right technology solutions.</p>
+          <div class="luminous-cta-actions">
             <a href="contact.html" class="btn btn-primary">
               <span>Get a Free Consultation</span>
               <i data-lucide="arrow-right"></i>
             </a>
-            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+            <a href="contact.html" class="btn btn-dark">Contact Us</a>
           </div>
         </div>
       </div>
@@ -483,7 +528,7 @@
 
   <!-- ============ GLOBAL FOOTER ============ -->
   <footer class="site-footer">
-    <div class="container">
+    <div class="container container--wide">
       <div class="footer-grid">
         <div>
           <a href="index.html" class="brand-link" aria-label="Nexora Global">
@@ -546,11 +591,10 @@
     </div>
   </footer>
 
-  <!-- Scripts -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/site-config.js?v=8.0"></script>
-  <script src="js/main.js?v=8.0"></script>
-  <script src="js/animations.js?v=8.0"></script>
+  <script src="js/site-config.js?v=10.1"></script>
+  <script src="js/main.js?v=10.1"></script>
+  <script src="js/animations.js?v=10.1"></script>
   <script>if (typeof lucide !== 'undefined') lucide.createIcons();</script>
 </body>
 </html>

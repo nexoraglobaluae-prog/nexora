@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const isMatch = s === activeSection;
       s.classList.toggle('active', isMatch);
       if (isMatch) {
-        s.querySelectorAll('.reveal-up').forEach((el) => el.classList.add('is-visible'));
+        s.querySelectorAll('.reveal-up, .media-reveal').forEach((el) => el.classList.add('is-visible'));
       }
     });
 
