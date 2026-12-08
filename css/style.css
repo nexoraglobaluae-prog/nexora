@@ -671,7 +671,7 @@ p {
 }
 
 /* ==========================================================================
-   6. HOMEPAGE HERO — CENTERED LUMINOUS COMPOSITION + LIVING AMBIENT LIGHT
+   6. HOMEPAGE HERO — CENTERED LUMINOUS COMPOSITION + ANIMATED LOGO WATERMARK
    ========================================================================== */
 .hero-luminous {
   position: relative;
@@ -686,18 +686,158 @@ p {
   padding-bottom: 92px;
 }
 
-/* Slow-breathing diffused violet & blue top ambient wash */
+/* Slow-breathing diffused violet & blue ambient wash */
 .hero-ambient-layer {
   position: absolute;
   inset: -6% -4% 0;
   background:
-    radial-gradient(ellipse 72% 46% at 50% 0%, rgba(86, 54, 197, 0.4) 0%, rgba(86, 54, 197, 0.14) 38%, rgba(40, 93, 187, 0.07) 60%, transparent 78%),
-    radial-gradient(ellipse 48% 36% at 74% 72%, rgba(40, 93, 187, 0.13) 0%, transparent 72%),
-    radial-gradient(ellipse 46% 34% at 24% 76%, rgba(86, 54, 197, 0.14) 0%, transparent 72%);
+    radial-gradient(ellipse 68% 44% at 50% 0%, rgba(86, 54, 197, 0.34) 0%, rgba(86, 54, 197, 0.11) 38%, rgba(40, 93, 187, 0.06) 60%, transparent 78%),
+    radial-gradient(ellipse 46% 34% at 72% 62%, rgba(40, 93, 187, 0.14) 0%, transparent 72%),
+    radial-gradient(ellipse 46% 34% at 28% 66%, rgba(86, 54, 197, 0.14) 0%, transparent 72%);
   pointer-events: none;
   z-index: 1;
   will-change: transform, opacity;
-  animation: ambientDrift 18s ease-in-out infinite;
+  animation: ambientDrift 20s ease-in-out infinite;
+}
+
+/* Oversized Animated Nexora Standalone Symbol Watermark */
+.hero-logo-watermark {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+}
+
+.hero-watermark-stage {
+  position: absolute;
+  left: 50%;
+  top: 53%;
+  width: clamp(820px, 76vw, 1220px);
+  aspect-ratio: 1200 / 555;
+  transform: translate(-50%, -50%);
+}
+
+.hero-watermark-float {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  will-change: transform;
+  animation: nexoraWatermarkDrift 24s ease-in-out infinite;
+}
+
+/* Soft violet-blue ambient halo localized closely around the symbol */
+.hero-watermark-glow {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  opacity: 0.09;
+  filter: blur(42px) saturate(1.7) brightness(1.12);
+  will-change: opacity;
+  animation: nexoraGlowBreath 18s ease-in-out infinite;
+}
+
+/* Base approved standalone Nexora symbol — understated ~5% resting opacity */
+.hero-watermark-base {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: contain;
+  opacity: 0.05;
+  filter: saturate(1.1) brightness(1.04);
+}
+
+/* Soft travelling violet-to-blue ambient wave masked strictly inside the symbol */
+.hero-watermark-chroma {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: url('../logo/nexora-symbol.png');
+  mask-image: url('../logo/nexora-symbol.png');
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.hero-watermark-chroma::before {
+  content: '';
+  position: absolute;
+  top: -22%;
+  bottom: -22%;
+  left: 0;
+  width: 78%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(86, 54, 197, 0.08) 20%,
+    rgba(86, 54, 197, 0.34) 44%,
+    rgba(40, 93, 187, 0.32) 64%,
+    rgba(40, 93, 187, 0.06) 84%,
+    transparent 100%
+  );
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: nexoraChromaWave 15s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+/* Focused violet-to-blue luminous light sweep gliding strictly inside the symbol */
+.hero-watermark-sweep {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: url('../logo/nexora-symbol.png');
+  mask-image: url('../logo/nexora-symbol.png');
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+.hero-watermark-sweep::before {
+  content: '';
+  position: absolute;
+  top: -24%;
+  bottom: -24%;
+  left: 0;
+  width: 52%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(86, 54, 197, 0.06) 16%,
+    rgba(86, 54, 197, 0.4) 36%,
+    rgba(162, 144, 255, 0.6) 49%,
+    rgba(78, 134, 236, 0.48) 62%,
+    rgba(40, 93, 187, 0.1) 82%,
+    transparent 100%
+  );
+  opacity: 0;
+  will-change: transform, opacity;
+  animation: nexoraLightSweep 13s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+/* Restrained readability cushion directly behind hero typography */
+.hero-readability-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 44% 38% at 50% 48%,
+    rgba(0, 0, 0, 0.36) 0%,
+    rgba(0, 0, 0, 0.14) 56%,
+    transparent 100%
+  );
 }
 
 .hero-luminous::after {
@@ -709,16 +849,62 @@ p {
   height: 150px;
   background: linear-gradient(180deg, transparent 0%, #000000 100%);
   pointer-events: none;
-  z-index: 3;
+  z-index: 4;
 }
 
-#hero-mesh-canvas {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 2;
-  pointer-events: none;
+@keyframes nexoraWatermarkDrift {
+  0%, 100% {
+    transform: translate3d(0, -4px, 0);
+  }
+  50% {
+    transform: translate3d(0, 4px, 0);
+  }
+}
+
+@keyframes nexoraGlowBreath {
+  0%, 100% {
+    opacity: 0.06;
+  }
+  50% {
+    opacity: 0.13;
+  }
+}
+
+@keyframes nexoraChromaWave {
+  0% {
+    transform: translate3d(-125%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.42;
+  }
+  78% {
+    opacity: 0.36;
+  }
+  100% {
+    transform: translate3d(175%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes nexoraLightSweep {
+  0% {
+    transform: translate3d(-135%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.54;
+  }
+  52% {
+    opacity: 0.62;
+  }
+  82% {
+    opacity: 0.46;
+  }
+  100% {
+    transform: translate3d(245%, 0, 0) skewX(-18deg);
+    opacity: 0;
+  }
 }
 
 .hero-center-content {
@@ -2738,8 +2924,26 @@ textarea:focus-visible {
     scroll-behavior: auto;
   }
 
-  .hero-ambient-layer {
+  .hero-ambient-layer,
+  .hero-watermark-float,
+  .hero-watermark-glow,
+  .hero-watermark-chroma::before,
+  .hero-watermark-sweep::before {
     animation: none !important;
+    transform: none !important;
+  }
+
+  .hero-watermark-chroma,
+  .hero-watermark-sweep {
+    display: none !important;
+  }
+
+  .hero-watermark-base {
+    opacity: 0.055;
+  }
+
+  .hero-watermark-glow {
+    opacity: 0.08;
   }
 
   .js-anim .hero-enter,
@@ -2833,6 +3037,11 @@ textarea:focus-visible {
 }
 
 @media (max-width: 1080px) {
+  .hero-watermark-stage {
+    width: min(98vw, 780px);
+    top: 51%;
+  }
+
   .header-inner {
     gap: 18px;
   }
@@ -3022,6 +3231,34 @@ textarea:focus-visible {
     min-height: 86svh;
     padding-top: calc(var(--nav-height) + 28px);
     padding-bottom: 72px;
+  }
+
+  .hero-watermark-stage {
+    width: min(134vw, 560px);
+    top: 48%;
+  }
+
+  .hero-watermark-glow {
+    opacity: 0.07;
+    filter: blur(28px) saturate(1.55);
+  }
+
+  .hero-watermark-base {
+    opacity: 0.048;
+  }
+
+  .hero-watermark-chroma,
+  .hero-watermark-sweep {
+    opacity: 0.78;
+  }
+
+  .hero-readability-veil {
+    background: radial-gradient(
+      ellipse 68% 44% at 50% 48%,
+      rgba(0, 0, 0, 0.42) 0%,
+      rgba(0, 0, 0, 0.16) 58%,
+      transparent 100%
+    );
   }
 
   .hero-center-content h1 {

@@ -1,162 +1,15 @@
 /**
  * Nexora Global — Premium Motion & Interactive Craft Engine (v10)
- * 1. Delicate flowing architectural wireframe mesh-wave (Hero canvas)
- * 2. Smooth multi-page exit/entry transitions (plus bfcache safety)
- * 3. Progressive scroll reveals (.reveal-up & .media-reveal) with sibling stagger
- * 4. Pointer-tracking subtle ambient sheen on .platform-card
- * 5. Gentle desktop-only vertical scroll parallax on [data-parallax] media
+ * 1. Smooth multi-page exit/entry transitions (plus bfcache safety)
+ * 2. Progressive scroll reveals (.reveal-up & .media-reveal) with sibling stagger
+ * 3. Pointer-tracking subtle ambient sheen on .platform-card
+ * 4. Gentle desktop-only vertical scroll parallax on [data-parallax] media
  */
 (function () {
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-  // 1. Delicate Flowing Wireframe Mesh-Wave in Hero
-  function initHeroMeshWave() {
-    const canvas = document.getElementById('hero-mesh-canvas');
-    if (!canvas) return;
-
-    const ctx = canvas.getContext('2d');
-    if (!ctx) return;
-
-    let width = 0;
-    let height = 0;
-    let dpr = 1;
-    let rafId = null;
-    let isVisible = true;
-
-    function resize() {
-      const parent = canvas.parentElement || document.body;
-      width = parent.clientWidth;
-      height = parent.clientHeight;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.max(1, Math.floor(width * dpr));
-      canvas.height = Math.max(1, Math.floor(height * dpr));
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-
-    resize();
-    window.addEventListener('resize', resize, { passive: true });
-
-    // Pause animation when hero scrolls offscreen to stay ultra-lightweight
-    if ('IntersectionObserver' in window) {
-      const visObs = new IntersectionObserver(
-        (entries) => {
-          isVisible = entries[0].isIntersecting;
-          if (isVisible && !prefersReduced && !rafId) {
-            rafId = requestAnimationFrame(loop);
-          }
-        },
-        { threshold: 0 }
-      );
-      visObs.observe(canvas);
-    }
-
-    let numStrands = 30;
-    let cols = 78;
-
-    function updateDensity() {
-      const isMobile = width <= 640;
-      numStrands = isMobile ? 22 : 30;
-      cols = isMobile ? 44 : 78;
-    }
-
-    updateDensity();
-    window.addEventListener('resize', updateDensity, { passive: true });
-
-    function computePoint(u, v, tSec) {
-      const isPortrait = height > width * 1.15;
-      const x = -width * 0.08 + u * (width * 1.16);
-      const baseSlope = isPortrait
-        ? height * (0.76 - u * 0.28)
-        : height * (0.86 - u * 0.44);
-      const wave1 = Math.sin(u * Math.PI * 2.15 - tSec * 0.3) * (height * (isPortrait ? 0.055 : 0.082));
-      const wave2 = Math.cos(u * Math.PI * 1.35 + tSec * 0.19) * (height * (isPortrait ? 0.028 : 0.04));
-      const twist = Math.sin(u * Math.PI * 1.9 + tSec * 0.16 + v * 1.35);
-      const ribbonSpread = height * ((isPortrait ? 0.11 : 0.145) + 0.045 * Math.sin(u * Math.PI * 1.5 - tSec * 0.13));
-      const offsetY = (v - 0.5) * ribbonSpread * (0.55 + 0.65 * Math.abs(twist));
-      const shearX = Math.sin(u * Math.PI * 2.0 + v * 2.2 + tSec * 0.2) * (isPortrait ? 8 : 14);
-
-      return {
-        x: x + shearX,
-        y: baseSlope + wave1 + wave2 + offsetY
-      };
-    }
-
-    function drawFrame(nowMs) {
-      const tSec = nowMs * 0.001;
-      ctx.clearRect(0, 0, width, height);
-
-      const grid = new Array(numStrands);
-      for (let s = 0; s < numStrands; s++) {
-        const v = s / (numStrands - 1);
-        const row = new Array(cols + 1);
-        for (let c = 0; c <= cols; c++) {
-          const u = c / cols;
-          row[c] = computePoint(u, v, tSec);
-        }
-        grid[s] = row;
-      }
-
-      // Delicate transverse wireframe contours
-      ctx.lineWidth = 0.55;
-      for (let c = 2; c < cols; c += 3) {
-        const u = c / cols;
-        const edgeFade = Math.sin(u * Math.PI);
-        const alpha = 0.046 * edgeFade;
-        ctx.strokeStyle = `rgba(143, 117, 245, ${alpha.toFixed(4)})`;
-        ctx.beginPath();
-        ctx.moveTo(grid[0][c].x, grid[0][c].y);
-        for (let s = 1; s < numStrands; s++) {
-          ctx.lineTo(grid[s][c].x, grid[s][c].y);
-        }
-        ctx.stroke();
-      }
-
-      // Flowing longitudinal silk-mesh strands (Nexora Purple to Cobalt Blue)
-      for (let s = 0; s < numStrands; s++) {
-        const v = s / (numStrands - 1);
-        const centerWeight = 1 - Math.abs(v - 0.5) * 1.45;
-        const alpha = Math.max(0.035, 0.17 * centerWeight);
-
-        const r = Math.round(148 * (1 - v) + 58 * v);
-        const g = Math.round(124 * (1 - v) + 114 * v);
-        const b = Math.round(246 * (1 - v) + 214 * v);
-
-        const grad = ctx.createLinearGradient(0, 0, width, 0);
-        grad.addColorStop(0, `rgba(${r}, ${g}, ${b}, 0)`);
-        grad.addColorStop(0.18, `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(4)})`);
-        grad.addColorStop(0.55, `rgba(${r}, ${g}, ${b}, ${(alpha * 1.15).toFixed(4)})`);
-        grad.addColorStop(0.86, `rgba(${r}, ${g}, ${b}, ${(alpha * 0.85).toFixed(4)})`);
-        grad.addColorStop(1, `rgba(${r}, ${g}, ${b}, 0)`);
-
-        ctx.strokeStyle = grad;
-        ctx.lineWidth = s % 6 === 0 ? 0.9 : 0.65;
-        ctx.beginPath();
-        ctx.moveTo(grid[s][0].x, grid[s][0].y);
-        for (let c = 1; c <= cols; c++) {
-          ctx.lineTo(grid[s][c].x, grid[s][c].y);
-        }
-        ctx.stroke();
-      }
-    }
-
-    function loop(nowMs) {
-      if (!isVisible) {
-        rafId = null;
-        return;
-      }
-      drawFrame(nowMs);
-      rafId = requestAnimationFrame(loop);
-    }
-
-    if (prefersReduced) {
-      drawFrame(1200);
-    } else {
-      rafId = requestAnimationFrame(loop);
-    }
-  }
-
-  // 2. Smooth Page Transitions for Internal Navigation
+  // 1. Smooth Page Transitions for Internal Navigation
   function initPageTransitions() {
     if (prefersReduced) return;
 
@@ -330,7 +183,6 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
-    initHeroMeshWave();
     initPageTransitions();
     initReveals();
     initCardSpotlights();
