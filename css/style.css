@@ -2927,6 +2927,7 @@ textarea:focus-visible {
   .hero-ambient-layer,
   .hero-watermark-float,
   .hero-watermark-glow,
+  .hero-watermark-base,
   .hero-watermark-chroma::before,
   .hero-watermark-sweep::before {
     animation: none !important;
@@ -3251,34 +3252,36 @@ textarea:focus-visible {
   }
 
   .hero-watermark-stage {
-    width: clamp(160px, 44vw, 190px);
-    top: 38.5%;
+    width: clamp(280px, 79vw, 340px);
+    max-width: calc(100vw - 24px);
+    top: 39.5%;
   }
 
   .hero-watermark-float {
-    animation: nexoraMobileWatermarkFloat 20s ease-in-out infinite;
+    animation: nexoraMobileWatermarkFloat 22s ease-in-out infinite;
   }
 
   .hero-watermark-glow {
-    opacity: 0.09;
-    filter: blur(22px) saturate(1.65) brightness(1.1);
+    opacity: 0.14;
+    filter: blur(28px) saturate(1.65) brightness(1.12);
     animation: nexoraMobileGlowBreath 18s ease-in-out infinite;
   }
 
   .hero-watermark-base {
-    opacity: 0.068;
+    opacity: 0.125;
+    animation: nexoraMobileColorIntensity 16s ease-in-out infinite;
   }
 
   .hero-watermark-chroma,
   .hero-watermark-sweep {
-    opacity: 0.7;
+    opacity: 0.85;
   }
 
   .hero-readability-veil {
     background: radial-gradient(
-      ellipse 64% 38% at 50% 42%,
-      rgba(0, 0, 0, 0.28) 0%,
-      rgba(0, 0, 0, 0.1) 58%,
+      ellipse 66% 40% at 50% 42%,
+      rgba(0, 0, 0, 0.34) 0%,
+      rgba(0, 0, 0, 0.12) 58%,
       transparent 100%
     );
   }
@@ -3567,7 +3570,7 @@ textarea:focus-visible {
   }
 
   .hero-watermark-stage {
-    top: 33%;
+    top: 34.5%;
   }
 
   .footer-nav a,
@@ -3578,19 +3581,30 @@ textarea:focus-visible {
 
 @keyframes nexoraMobileWatermarkFloat {
   0%, 100% {
-    transform: translate3d(0, -4px, 0) scale(0.985);
+    transform: translate3d(0, -5px, 0) scale(0.985);
   }
   50% {
-    transform: translate3d(0, 4px, 0) scale(1.035);
+    transform: translate3d(0, 5px, 0) scale(1.03);
   }
 }
 
 @keyframes nexoraMobileGlowBreath {
   0%, 100% {
-    opacity: 0.06;
+    opacity: 0.1;
   }
   50% {
-    opacity: 0.12;
+    opacity: 0.18;
+  }
+}
+
+@keyframes nexoraMobileColorIntensity {
+  0%, 100% {
+    opacity: 0.11;
+    filter: saturate(1.12) brightness(1.02);
+  }
+  50% {
+    opacity: 0.14;
+    filter: saturate(1.32) brightness(1.14);
   }
 }
 
