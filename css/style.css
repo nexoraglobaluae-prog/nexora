@@ -3177,18 +3177,35 @@ textarea:focus-visible {
 
 @media (max-width: 640px) {
   :root {
-    --nav-height: 68px;
+    --nav-height: 78px;
     --section-space: 64px;
     --gutter: 18px;
   }
 
   .site-header.scrolled {
-    height: 68px;
+    height: 76px;
   }
 
-  .brand-logo {
-    height: 22px;
-    max-width: 145px;
+  .site-header .header-inner {
+    padding-left: clamp(20px, 5.5vw, 24px);
+    padding-right: clamp(20px, 5.5vw, 24px);
+    gap: 16px;
+  }
+
+  .site-header .brand-link {
+    height: 44px;
+    line-height: 0;
+  }
+
+  .site-header .brand-logo {
+    width: clamp(145px, 40vw, 162px);
+    height: auto;
+    max-width: calc(100vw - 108px);
+    object-fit: contain;
+  }
+
+  .services-tabs-bar {
+    top: 76px;
   }
 
   .mobile-nav-links a {
