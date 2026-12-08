@@ -51,18 +51,30 @@
       visObs.observe(canvas);
     }
 
-    const numStrands = 30;
-    const cols = 78;
+    let numStrands = 30;
+    let cols = 78;
+
+    function updateDensity() {
+      const isMobile = width <= 640;
+      numStrands = isMobile ? 22 : 30;
+      cols = isMobile ? 44 : 78;
+    }
+
+    updateDensity();
+    window.addEventListener('resize', updateDensity, { passive: true });
 
     function computePoint(u, v, tSec) {
+      const isPortrait = height > width * 1.15;
       const x = -width * 0.08 + u * (width * 1.16);
-      const baseSlope = height * (0.86 - u * 0.44);
-      const wave1 = Math.sin(u * Math.PI * 2.15 - tSec * 0.3) * (height * 0.082);
-      const wave2 = Math.cos(u * Math.PI * 1.35 + tSec * 0.19) * (height * 0.04);
+      const baseSlope = isPortrait
+        ? height * (0.76 - u * 0.28)
+        : height * (0.86 - u * 0.44);
+      const wave1 = Math.sin(u * Math.PI * 2.15 - tSec * 0.3) * (height * (isPortrait ? 0.055 : 0.082));
+      const wave2 = Math.cos(u * Math.PI * 1.35 + tSec * 0.19) * (height * (isPortrait ? 0.028 : 0.04));
       const twist = Math.sin(u * Math.PI * 1.9 + tSec * 0.16 + v * 1.35);
-      const ribbonSpread = height * (0.145 + 0.052 * Math.sin(u * Math.PI * 1.5 - tSec * 0.13));
+      const ribbonSpread = height * ((isPortrait ? 0.11 : 0.145) + 0.045 * Math.sin(u * Math.PI * 1.5 - tSec * 0.13));
       const offsetY = (v - 0.5) * ribbonSpread * (0.55 + 0.65 * Math.abs(twist));
-      const shearX = Math.sin(u * Math.PI * 2.0 + v * 2.2 + tSec * 0.2) * 14;
+      const shearX = Math.sin(u * Math.PI * 2.0 + v * 2.2 + tSec * 0.2) * (isPortrait ? 8 : 14);
 
       return {
         x: x + shearX,
@@ -206,7 +218,7 @@
 
     // Assign subtle staggered delays to grouped siblings inside grids/lists
     const staggerGroups = document.querySelectorAll(
-      '.solutions-platform-grid, .work-discipline-list, .showcase-duo-stage, .industries-lead-pair, .industries-index-grid, .why-numbered-list, .amc-spec-list, .swiss-grid-3, .swiss-grid-2, .directory-ledger, .contact-directory'
+      '.solutions-platform-grid, .showcase-duo-stage, .industries-lead-pair, .industries-index-grid, .why-numbered-list, .amc-spec-list, .swiss-grid-3, .swiss-grid-2, .directory-ledger, .contact-directory'
     );
 
     staggerGroups.forEach((group) => {
@@ -219,6 +231,7 @@
       });
     });
 
+    const isCompactViewport = window.innerWidth <= 768;
     const observer = new IntersectionObserver(
       (entries, obs) => {
         entries.forEach((entry) => {
@@ -228,12 +241,14 @@
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -28px 0px' }
+      isCompactViewport
+        ? { threshold: 0.01, rootMargin: '0px 0px 80px 0px' }
+        : { threshold: 0.08, rootMargin: '0px 0px -28px 0px' }
     );
 
     targets.forEach((el) => {
       const rect = el.getBoundingClientRect();
-      if (rect.top < window.innerHeight * 0.94 && rect.height > 0) {
+      if (rect.top < window.innerHeight * 1.02 && rect.height > 0) {
         el.classList.add('is-visible');
       } else {
         observer.observe(el);

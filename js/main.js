@@ -1,4 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
+  document.documentElement.classList.add('js-ready');
+
   // 1. Hydrate centralized contact & social configuration from js/site-config.js
   const config = window.NEXORA_SITE_CONFIG;
   if (config) {
@@ -50,7 +52,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!navToggle || !mobileDrawer) return;
     mobileDrawer.classList.toggle('active', open);
     navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    document.body.style.overflow = open ? 'hidden' : '';
+    document.documentElement.classList.toggle('nav-open', open);
+    document.body.classList.toggle('nav-open', open);
 
     const bars = navToggle.querySelectorAll('span');
     if (bars.length === 2) {
@@ -79,6 +82,12 @@ document.addEventListener('DOMContentLoaded', () => {
         setDrawer(false);
       }
     });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 880 && mobileDrawer.classList.contains('active')) {
+        setDrawer(false);
+      }
+    }, { passive: true });
   }
 
   // 4. Active Page Indicator (Desktop & Mobile)
@@ -125,8 +134,10 @@ document.addEventListener('DOMContentLoaded', () => {
     scrollCue.addEventListener('click', () => {
       const target = document.querySelector('#solutions, main .section, main .band');
       if (target) {
+        const offset = header ? header.offsetHeight : 68;
+        const targetTop = target.getBoundingClientRect().top + window.scrollY - offset;
         window.scrollTo({
-          top: target.offsetTop - 70,
+          top: Math.max(0, targetTop),
           behavior: 'smooth'
         });
       }
@@ -164,117 +175,82 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 9. Featured Work Custom Video Showcase Controller
-  const workFrame = document.getElementById('featured-work-frame');
-  const workVideo = document.getElementById('featured-work-video');
-  const workOverlay = document.getElementById('featured-work-overlay');
-  const workPlayBtn = document.getElementById('featured-work-play');
-  const workDuration = document.getElementById('work-video-duration');
-  const workFallback = document.getElementById('featured-work-fallback');
-  const workRetryBtn = document.getElementById('featured-work-retry');
+  // 9. Interactive Full-Bleed Image Cards (Mobile Tap, Keyboard & Accessibility)
+  const revealCards = Array.from(document.querySelectorAll('[data-reveal-card]'));
+  if (revealCards.length > 0) {
+    const fineHoverQuery = window.matchMedia('(hover: hover) and (pointer: fine)');
 
-  if (workFrame && workVideo && workOverlay) {
-    // Keep native controls hidden only while custom overlay is active (progressive enhancement)
-    workVideo.controls = false;
+    const setCardExpanded = (card, expanded) => {
+      const toggle = card.querySelector('.card-reveal-toggle');
 
-    const formatTime = (sec) => {
-      if (!Number.isFinite(sec) || sec <= 0) return '0:45';
-      const total = Math.round(sec);
-      const mins = Math.floor(total / 60);
-      const rem = total % 60;
-      return `${mins}:${String(rem).padStart(2, '0')}`;
-    };
-
-    const syncDuration = () => {
-      if (workDuration && Number.isFinite(workVideo.duration) && workVideo.duration > 0) {
-        workDuration.textContent = formatTime(workVideo.duration);
-      }
-    };
-
-    if (workVideo.readyState >= 1) {
-      syncDuration();
-    } else {
-      workVideo.addEventListener('loadedmetadata', syncDuration);
-    }
-
-    const showFallback = () => {
-      if (workFallback) workFallback.hidden = false;
-      workFrame.classList.remove('is-playing');
-      workVideo.controls = false;
-    };
-
-    const startPlayback = () => {
-      if (workFallback) workFallback.hidden = true;
-      workVideo.controls = true;
-      workFrame.classList.add('is-playing');
-
-      const playPromise = workVideo.play();
-      if (playPromise && typeof playPromise.catch === 'function') {
-        playPromise.catch((err) => {
-          // Ignore benign AbortError if user immediately pauses; show fallback on real media failure
-          if (err && err.name !== 'AbortError' && workVideo.error) {
-            showFallback();
+      if (expanded && card.parentElement) {
+        card.parentElement.querySelectorAll('[data-reveal-card].is-expanded').forEach((sibling) => {
+          if (sibling !== card) {
+            sibling.classList.remove('is-expanded');
+            const sibToggle = sibling.querySelector('.card-reveal-toggle');
+            if (sibToggle) sibToggle.setAttribute('aria-expanded', 'false');
           }
         });
       }
+
+      card.classList.toggle('is-expanded', expanded);
+      if (toggle) {
+        toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+      }
     };
 
-    workOverlay.addEventListener('click', (e) => {
-      e.preventDefault();
-      startPlayback();
-    });
+    revealCards.forEach((card) => {
+      let lastPointerType = '';
 
-    if (workPlayBtn) {
-      workPlayBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        startPlayback();
-      });
-    }
-
-    workVideo.addEventListener('play', () => {
-      if (workFallback) workFallback.hidden = true;
-      workVideo.controls = true;
-      workFrame.classList.add('is-playing');
-    });
-
-    workVideo.addEventListener('ended', () => {
-      workFrame.classList.remove('is-playing');
-      workVideo.controls = false;
-      try {
-        workVideo.currentTime = 0;
-      } catch (_) {
-        // Ignore seek errors on some mobile browsers
-      }
-    });
-
-    // Catch terminal media failure on last <source> or <video>
-    const sources = workVideo.querySelectorAll('source');
-    const lastSource = sources[sources.length - 1];
-    if (lastSource) {
-      lastSource.addEventListener('error', showFallback);
-    }
-    workVideo.addEventListener('error', showFallback);
-
-    if (workRetryBtn) {
-      workRetryBtn.addEventListener('click', () => {
-        if (workFallback) workFallback.hidden = true;
-        workVideo.load();
-        startPlayback();
-      });
-    }
-
-    // Automatically pause playback if the showcase scrolls completely out of view
-    if ('IntersectionObserver' in window) {
-      const videoVisObserver = new IntersectionObserver(
-        (entries) => {
-          if (!entries[0].isIntersecting && !workVideo.paused) {
-            workVideo.pause();
-          }
+      card.addEventListener(
+        'pointerdown',
+        (e) => {
+          lastPointerType = e.pointerType || '';
         },
-        { threshold: 0 }
+        { passive: true }
       );
-      videoVisObserver.observe(workFrame);
+
+      card.addEventListener('click', (e) => {
+        const link = e.target.closest('a[href]');
+        if (link) {
+          // Allow CTA links to navigate independently once visible
+          return;
+        }
+
+        const toggleBtn = e.target.closest('.card-reveal-toggle');
+        if (toggleBtn) {
+          e.preventDefault();
+          e.stopPropagation();
+          setCardExpanded(card, !card.classList.contains('is-expanded'));
+          return;
+        }
+
+        const isTouchLike =
+          lastPointerType === 'touch' ||
+          lastPointerType === 'pen' ||
+          !fineHoverQuery.matches;
+
+        if (isTouchLike) {
+          setCardExpanded(card, !card.classList.contains('is-expanded'));
+        }
+      });
+
+      card.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && card.classList.contains('is-expanded')) {
+          setCardExpanded(card, false);
+          const toggle = card.querySelector('.card-reveal-toggle');
+          if (toggle) toggle.focus();
+        }
+      });
+    });
+
+    // Clear touch-expanded state cleanly if switching to a hover-capable desktop pointer
+    if (typeof fineHoverQuery.addEventListener === 'function') {
+      fineHoverQuery.addEventListener('change', (e) => {
+        if (e.matches) {
+          revealCards.forEach((card) => setCardExpanded(card, false));
+        }
+      });
     }
   }
 });
