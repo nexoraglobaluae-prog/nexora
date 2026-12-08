@@ -3251,29 +3251,34 @@ textarea:focus-visible {
   }
 
   .hero-watermark-stage {
-    width: min(134vw, 560px);
-    top: 48%;
+    width: clamp(160px, 44vw, 190px);
+    top: 38.5%;
+  }
+
+  .hero-watermark-float {
+    animation: nexoraMobileWatermarkFloat 20s ease-in-out infinite;
   }
 
   .hero-watermark-glow {
-    opacity: 0.07;
-    filter: blur(28px) saturate(1.55);
+    opacity: 0.09;
+    filter: blur(22px) saturate(1.65) brightness(1.1);
+    animation: nexoraMobileGlowBreath 18s ease-in-out infinite;
   }
 
   .hero-watermark-base {
-    opacity: 0.048;
+    opacity: 0.068;
   }
 
   .hero-watermark-chroma,
   .hero-watermark-sweep {
-    opacity: 0.78;
+    opacity: 0.7;
   }
 
   .hero-readability-veil {
     background: radial-gradient(
-      ellipse 68% 44% at 50% 48%,
-      rgba(0, 0, 0, 0.42) 0%,
-      rgba(0, 0, 0, 0.16) 58%,
+      ellipse 64% 38% at 50% 42%,
+      rgba(0, 0, 0, 0.28) 0%,
+      rgba(0, 0, 0, 0.1) 58%,
       transparent 100%
     );
   }
@@ -3561,9 +3566,31 @@ textarea:focus-visible {
     padding-bottom: 58px;
   }
 
+  .hero-watermark-stage {
+    top: 33%;
+  }
+
   .footer-nav a,
   .footer-contact-item {
     font-size: 0.84rem;
+  }
+}
+
+@keyframes nexoraMobileWatermarkFloat {
+  0%, 100% {
+    transform: translate3d(0, -4px, 0) scale(0.985);
+  }
+  50% {
+    transform: translate3d(0, 4px, 0) scale(1.035);
+  }
+}
+
+@keyframes nexoraMobileGlowBreath {
+  0%, 100% {
+    opacity: 0.06;
+  }
+  50% {
+    opacity: 0.12;
   }
 }
 
