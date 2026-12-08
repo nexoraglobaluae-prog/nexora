@@ -1,44 +1,41 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const tabs = document.querySelectorAll('.tab-btn');
+  const tabs = document.querySelectorAll('.tab-btn[data-tab]');
   const sections = document.querySelectorAll('.services-category-section');
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const catalogTop = document.getElementById('services-catalog');
 
-  function switchTab(tabId) {
+  function switchTab(tabId, shouldScroll) {
     if (!tabId) return;
-
-    tabs.forEach(t => {
-      t.classList.remove('active');
-      t.setAttribute('aria-selected', 'false');
-    });
-    sections.forEach(s => s.classList.remove('active'));
 
     const activeTab = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
     const activeSection = document.getElementById(`services-${tabId}`);
+    if (!activeTab || !activeSection) return;
 
-    if (activeTab && activeSection) {
-      activeTab.classList.add('active');
-      activeTab.setAttribute('aria-selected', 'true');
-      activeSection.classList.add('active');
+    tabs.forEach((t) => {
+      const isMatch = t === activeTab;
+      t.classList.toggle('active', isMatch);
+      t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+    });
 
-      if (typeof ScrollTrigger !== 'undefined') {
-        ScrollTrigger.refresh();
+    sections.forEach((s) => {
+      const isMatch = s === activeSection;
+      s.classList.toggle('active', isMatch);
+      if (isMatch) {
+        s.querySelectorAll('.reveal-up').forEach((el) => el.classList.add('is-visible'));
       }
+    });
 
-      if (!prefersReducedMotion && typeof gsap !== 'undefined') {
-        const cardsToAnimate = activeSection.querySelectorAll('.reveal-card, .av-solution-item, .ict-solution-row');
-        gsap.fromTo(
-          cardsToAnimate,
-          { opacity: 0, y: 18 },
-          { opacity: 1, y: 0, stagger: 0.05, duration: 0.5, ease: 'power3.out', overwrite: 'auto', clearProps: 'transform' }
-        );
+    if (shouldScroll && catalogTop) {
+      const y = catalogTop.getBoundingClientRect().top + window.scrollY - 140;
+      if (window.scrollY > y + 80) {
+        window.scrollTo({ top: y, behavior: 'smooth' });
       }
     }
   }
 
-  tabs.forEach(tab => {
+  tabs.forEach((tab) => {
     tab.addEventListener('click', () => {
       const tabId = tab.getAttribute('data-tab');
-      switchTab(tabId);
+      switchTab(tabId, true);
 
       const url = new URL(window.location);
       url.searchParams.set('tab', tabId);
@@ -48,10 +45,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const urlParams = new URLSearchParams(window.location.search);
   const initialTab = urlParams.get('tab');
+  const validTabs = ['av', 'elv', 'ict', 'automation', 'security', 'specialized'];
 
-  if (initialTab && ['av', 'elv', 'ict', 'automation', 'security', 'specialized'].includes(initialTab)) {
-    switchTab(initialTab);
-  } else {
-    switchTab('av');
-  }
+  switchTab(validTabs.includes(initialTab) ? initialTab : 'av', false);
 });

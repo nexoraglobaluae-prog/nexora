@@ -5,226 +5,251 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Annual Maintenance Contracts (AMC) — Nexora Global</title>
   <meta name="description" content="Secure your technology uptime with Nexora Global's Annual Maintenance Contracts. Certified servicing for AV, ELV, and ICT infrastructures in the UAE.">
-  <link rel="stylesheet" href="css/style.css?v=7.0">
+  <link rel="stylesheet" href="css/style.css?v=8.0">
 </head>
 <body>
 
-  <div class="background-canvas"></div>
-  <div class="aurora-glow aurora-1"></div>
-  <div class="aurora-glow aurora-2"></div>
-  <div class="hexagon-grid"></div>
-
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo-link" aria-label="Nexora Global">
-        <div class="logo-img-wrapper">
-          <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-        </div>
+  <!-- ============ GLOBAL HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Nexora Global">
+        <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo">
       </a>
-      <nav class="nav-menu-wrapper">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="amc.html" class="nav-link active">AMC Services</a></li>
-          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="amc.html" class="nav-link active">AMC Services</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle Navigation">
-        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Get Started</a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
       </button>
-      <a href="contact.html" class="btn btn-primary nav-cta-btn"><span>Get Started</span></a>
     </div>
   </header>
 
-  <!-- ============ AMC HERO ============ -->
-  <section class="amc-hero">
-    <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 60px; position: relative; z-index: 1;">
-      <div>
-        <span class="section-badge">Service Agreements</span>
-        <h1 style="margin-bottom: 20px;">Always On.<br><span class="gradient-text">Always Protected.</span></h1>
-        <p style="max-width: 520px;">Comprehensive Annual Maintenance Contracts for all your AV, ELV, ICT, and Electromechanical Automation systems. Proactive servicing, control diagnostics, software patches, and immediate emergency dispatches.</p>
-      </div>
-      <div style="display: flex; justify-content: center;">
-        <div class="amc-shield-wrapper">
-          <svg viewBox="0 0 200 200" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg" class="shield-assembled-group" style="transform-origin: center;">
-            <path class="shield-piece shield-left" d="M 100,20 C 70,20 40,40 40,90 C 40,140 85,170 100,180" stroke="#5636C5" stroke-width="4.5" stroke-linecap="round"/>
-            <path class="shield-piece shield-right" d="M 100,20 C 130,20 160,40 160,90 C 160,140 115,170 100,180" stroke="#285DBB" stroke-width="4.5" stroke-linecap="round"/>
-            <circle class="shield-piece shield-core" cx="100" cy="95" r="22" fill="url(#shieldCoreGrad)"/>
-            <path class="shield-piece shield-core" d="M 92,95 L 98,101 L 108,89" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            <defs>
-              <linearGradient id="shieldCoreGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stop-color="#5636C5"/><stop offset="100%" stop-color="#285DBB"/>
-              </linearGradient>
-            </defs>
-          </svg>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ MARQUEE DIVIDER ============ -->
-  <div class="marquee-cylinder-container">
-    <div class="marquee-cylinder-wrap">
-      <div class="marquee-cylinder-track">
-        <div class="marquee-text-item">Preventive Maintenance</div>
-        <div class="marquee-text-item">Corrective Maintenance</div>
-        <div class="marquee-text-item">24/7 Monitoring</div>
-        <div class="marquee-text-item">On-Site Support</div>
-        <div class="marquee-text-item">System Health Checks</div>
-        <div class="marquee-text-item">Preventive Maintenance</div>
-        <div class="marquee-text-item">Corrective Maintenance</div>
-        <div class="marquee-text-item">24/7 Monitoring</div>
-        <div class="marquee-text-item">On-Site Support</div>
-        <div class="marquee-text-item">System Health Checks</div>
+  <div class="mobile-drawer" aria-label="Mobile Navigation">
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span>Home</span><span class="m-idx">01</span></a>
+      <a href="about.html"><span>About Us</span><span class="m-idx">02</span></a>
+      <a href="services.html"><span>Services</span><span class="m-idx">03</span></a>
+      <a href="amc.html" class="active"><span>AMC Services</span><span class="m-idx">04</span></a>
+      <a href="contact.html"><span>Contact Us</span><span class="m-idx">05</span></a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Get Started</a>
+      <div class="mobile-drawer-meta">
+        <a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a>
+        <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
   </div>
 
-  <!-- ============ AMC BENEFITS ============ -->
-  <section class="section">
-    <div class="container">
-      <div class="section-header fade-up-trigger">
-        <span class="section-badge">AMC Benefits</span>
-        <h2 class="section-title">What's Covered in<br><span class="gradient-text">Our Contracts</span></h2>
-        <p class="section-desc">Tailor-made Service Level Agreements designed to maximize hardware longevity and secure network assets.</p>
+  <main>
+
+    <!-- ============ AMC HERO — ARCHITECTURAL SPLIT ============ -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-split">
+          <div>
+            <span class="eyebrow">Service Agreements</span>
+            <h1 class="display-xl" style="margin-bottom: 24px;">
+              Always On.
+              <span class="hero-headline-accent">Always Protected.</span>
+            </h1>
+            <p class="lead-copy" style="max-width: 540px; margin-bottom: 36px;">
+              Comprehensive Annual Maintenance Contracts for all your AV, ELV, ICT, and Electromechanical Automation systems. Proactive servicing, control diagnostics, software patches, and immediate emergency dispatches.
+            </p>
+            <div class="hero-cta-group">
+              <a href="contact.html?type=amc" class="btn btn-primary">
+                <span>Request SLA Proposal</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+              <a href="services.html" class="btn btn-outline">Explore Solutions</a>
+            </div>
+          </div>
+
+          <div class="page-hero-media page-hero-media--tall">
+            <img src="images/amc-spotlight.jpg" alt="Certified Systems Maintenance Engineer Servicing Rack Infrastructure">
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="amc-benefits-grid">
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="shield-alert" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Preventive & Corrective Maintenance</h3>
-            <p>Periodic hardware testing, optical cleaning, sensor alignments, and replacement of aging modules before failures impact your business.</p>
-          </div>
-        </div>
-
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="wrench" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Periodic On-Site Visits</h3>
-            <p>Scheduled visits for system tune-ups, security firmware upgrades, cabling health reviews, and localized physical repairs.</p>
-          </div>
-        </div>
-
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="activity" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Scheduled Checkups 24/7</h3>
-            <p>Software analytics and remote telemetry health inspections running continuously to detect performance bottlenecks.</p>
-          </div>
-        </div>
-
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="eye" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Round-the-Clock Monitoring</h3>
-            <p>Real-time gateway monitoring and automated threshold warnings alerting our service centers to potential errors instantly.</p>
-          </div>
-        </div>
-
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="headset" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Support System Upkeep</h3>
-            <p>Regular maintenance of management consoles, user directory synchronization, databases, and configuration backups.</p>
-          </div>
-        </div>
-
-        <div class="glass-card benefit-card reveal-card">
-          <div class="benefit-bullet-icon"><i data-lucide="radio" style="width: 20px; height: 20px;"></i></div>
-          <div class="benefit-text">
-            <h3>Communication Maintenance</h3>
-            <p>Continuous validation of wireless signals, fiber optic links, intercom matrices, and public address amplifiers.</p>
-          </div>
+    <!-- ============ SERVICE COVERAGE STRIP (STATIC ARCHITECTURAL BAR) ============ -->
+    <div class="amc-pillars-strip">
+      <div class="container">
+        <div class="amc-pillars-row">
+          <div class="amc-pillar-item">Preventive Maintenance</div>
+          <div class="amc-pillar-item">Corrective Maintenance</div>
+          <div class="amc-pillar-item">24/7 Monitoring</div>
+          <div class="amc-pillar-item">On-Site Support</div>
+          <div class="amc-pillar-item">System Health Checks</div>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- ============ FINAL CTA ============ -->
-  <section class="section final-cta" style="border-top: 1px solid #242424;">
-    <div class="container">
-      <div class="final-cta-card final-cta-content">
-        <div>
-          <h2 class="final-cta-title">Looking for a Custom SLA?</h2>
-          <p class="final-cta-desc">Tell us your system details and response time needs. We will structure an agreement that fits perfectly.</p>
+    <!-- ============ AMC BENEFITS — SWISS 2-COLUMN SPECIFICATION LEDGER ============ -->
+    <section class="band band--no-border">
+      <div class="container">
+        <div class="section-intro reveal-up">
+          <div>
+            <span class="eyebrow">AMC Benefits</span>
+            <h2 class="display-lg">What's Covered in <span class="accent-word">Our Contracts</span></h2>
+          </div>
+          <p class="lead-copy">
+            Tailor-made Service Level Agreements designed to maximize hardware longevity and secure network assets.
+          </p>
         </div>
-        <div class="final-cta-actions">
-          <a href="contact.html?type=amc" class="btn btn-primary"><span>Request SLA Proposal</span> <i data-lucide="file-text" style="width: 16px; height: 16px;"></i></a>
-          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+
+        <div class="amc-coverage-grid reveal-up">
+          <article class="amc-coverage-cell">
+            <span class="index-num">01</span>
+            <div>
+              <h3>Preventive &amp; Corrective Maintenance</h3>
+              <p>Periodic hardware testing, optical cleaning, sensor alignments, and replacement of aging modules before failures impact your business.</p>
+            </div>
+          </article>
+
+          <article class="amc-coverage-cell">
+            <span class="index-num">02</span>
+            <div>
+              <h3>Periodic On-Site Visits</h3>
+              <p>Scheduled visits for system tune-ups, security firmware upgrades, cabling health reviews, and localized physical repairs.</p>
+            </div>
+          </article>
+
+          <article class="amc-coverage-cell">
+            <span class="index-num">03</span>
+            <div>
+              <h3>Scheduled Checkups 24/7</h3>
+              <p>Software analytics and remote telemetry health inspections running continuously to detect performance bottlenecks.</p>
+            </div>
+          </article>
+
+          <article class="amc-coverage-cell">
+            <span class="index-num">04</span>
+            <div>
+              <h3>Round-the-Clock Monitoring</h3>
+              <p>Real-time gateway monitoring and automated threshold warnings alerting our service centers to potential errors instantly.</p>
+            </div>
+          </article>
+
+          <article class="amc-coverage-cell">
+            <span class="index-num">05</span>
+            <div>
+              <h3>Support System Upkeep</h3>
+              <p>Regular maintenance of management consoles, user directory synchronization, databases, and configuration backups.</p>
+            </div>
+          </article>
+
+          <article class="amc-coverage-cell">
+            <span class="index-num">06</span>
+            <div>
+              <h3>Communication Maintenance</h3>
+              <p>Continuous validation of wireless signals, fiber optic links, intercom matrices, and public address amplifiers.</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
+    <!-- ============ FINAL CTA ============ -->
+    <section class="closing-cta">
+      <div class="container">
+        <div class="closing-cta-inner reveal-up">
+          <div>
+            <h2 class="display-lg">Looking for a Custom SLA?</h2>
+            <p class="lead-copy">Tell us your system details and response time needs. We will structure an agreement that fits perfectly.</p>
+          </div>
+          <div class="closing-cta-actions">
+            <a href="contact.html?type=amc" class="btn btn-primary">
+              <span>Request SLA Proposal</span>
+              <i data-lucide="file-text"></i>
+            </a>
+            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ GLOBAL FOOTER ============ -->
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="logo-link footer-brand-logo" aria-label="Nexora Global">
-            <div class="logo-img-wrapper">
-              <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-            </div>
+        <div>
+          <a href="index.html" class="brand-link" aria-label="Nexora Global">
+            <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo" style="height: 28px;">
           </a>
-          <p class="footer-brand-tagline">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
+          <p class="footer-brand-desc">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
           <!-- DEMO SOCIAL LINKS — centralized in js/site-config.js -->
-          <div class="footer-socials" aria-label="Social Media">
-            <a href="#linkedin-demo" data-site-social="linkedin" class="social-btn" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#instagram-demo" data-site-social="instagram" class="social-btn" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="#facebook-demo" data-site-social="facebook" class="social-btn" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-            <a href="#x-demo" data-site-social="x" class="social-btn" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-            <a href="#youtube-demo" data-site-social="youtube" class="social-btn" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#facebook-demo" data-site-social="facebook" class="social-link" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#x-demo" data-site-social="x" class="social-link" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#youtube-demo" data-site-social="youtube" class="social-link" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
           </div>
         </div>
-        <div class="footer-column">
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="index.html">Home</a></li>
-            <li class="footer-link"><a href="about.html">About Us</a></li>
-            <li class="footer-link"><a href="services.html">Services</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
-            <li class="footer-link"><a href="contact.html">Contact Us</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
-        <div class="footer-column">
-          <h4>Solutions</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="services.html?tab=av">AV Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=elv">ELV Systems</a></li>
-            <li class="footer-link"><a href="services.html?tab=ict">ICT Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=specialized">Specialized Solutions</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Solutions</h4>
+          <ul class="footer-nav">
+            <li><a href="services.html?tab=av">AV Solutions</a></li>
+            <li><a href="services.html?tab=elv">ELV Systems</a></li>
+            <li><a href="services.html?tab=ict">ICT Solutions</a></li>
+            <li><a href="services.html?tab=specialized">Specialized Solutions</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
           </ul>
         </div>
-        <div class="footer-column">
-          <h4>Contact</h4>
-          <ul class="footer-links footer-contact-list">
-            <!-- CONFIRMED PHONE & WHATSAPP -->
-            <li class="footer-link"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
-            <li class="footer-link"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
+            <li class="footer-contact-item"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
             <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
+            <li class="footer-contact-item"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
             <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
+            <li class="footer-contact-item"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
           </ul>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; <span id="footer-year">2026</span> Nexora Global. All rights reserved.</p>
-        <div class="footer-bottom-links"><a href="#" class="footer-bottom-link">Privacy Policy</a><a href="#" class="footer-bottom-link">Terms of Service</a></div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/site-config.js?v=7.0"></script>
-  <script src="js/main.js?v=7.0"></script>
-  <script src="js/animations.js?v=7.0"></script>
-  <script>lucide.createIcons();</script>
+  <script src="js/site-config.js?v=8.0"></script>
+  <script src="js/main.js?v=8.0"></script>
+  <script src="js/animations.js?v=8.0"></script>
+  <script>if (typeof lucide !== 'undefined') lucide.createIcons();</script>
 </body>
 </html>

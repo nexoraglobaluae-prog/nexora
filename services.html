@@ -5,785 +5,554 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Our Services — Nexora Global</title>
   <meta name="description" content="Explore Nexora Global's enterprise services: AV Solutions, ELV Systems, ICT Infrastructure, Smart Automation, Security Systems, Golf Simulators, and Acoustic Fit-Out in the UAE.">
-  <!-- Core CSS -->
-  <link rel="stylesheet" href="css/style.css?v=7.0">
+  <link rel="stylesheet" href="css/style.css?v=8.0">
 </head>
 <body>
 
-  <!-- Dynamic Background effects -->
-  <div class="background-canvas"></div>
-  <div class="aurora-glow aurora-1"></div>
-  <div class="aurora-glow aurora-2"></div>
-  <div class="hexagon-grid"></div>
-
-  <!-- Header Navigation -->
-  <header class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo-link" aria-label="Nexora Global">
-        <div class="logo-img-wrapper">
-          <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-        </div>
+  <!-- ============ GLOBAL HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Nexora Global">
+        <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo">
       </a>
-      
-      <nav class="nav-menu-wrapper">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="services.html" class="nav-link active">Services</a></li>
-          <li><a href="amc.html" class="nav-link">AMC Services</a></li>
-          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+          <li class="nav-item"><a href="amc.html" class="nav-link">AMC Services</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
         </ul>
       </nav>
-      
-      <button class="nav-toggle" aria-label="Toggle Navigation">
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-        <span class="hamburger-line"></span>
-      </button>
 
-      <a href="contact.html" class="btn btn-primary nav-cta-btn"><span>Get Started</span></a>
+      <a href="contact.html" class="btn btn-primary header-cta">Get Started</a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
     </div>
   </header>
 
-  <!-- Page Header -->
-  <section class="about-hero" style="padding-bottom: 20px;">
-    <div class="container">
-      <span class="section-badge">Service Portfolio</span>
-      <h1 class="gradient-text" style="font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 800; margin-bottom: 20px;">Infrastructure Integrations</h1>
-      <p style="max-width: 600px; margin: 0 auto 45px;">Select a category below to explore our enterprise solutions in AV engineering, physical security ELV, and fiber/network ICT.</p>
-
-      <!-- Services Circuit Diagram Hub -->
-      <div class="services-hub-diagram fade-up-trigger">
-        <svg viewBox="0 0 600 150" width="100%" height="150" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <!-- Hub line paths that draw on scroll -->
-          <path class="hub-line hub-line-av" d="M 300,85 L 120,85" stroke="#5636C5" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
-          <path class="hub-line hub-line-elv" d="M 300,85 L 300,25" stroke="#285DBB" stroke-width="2.5" stroke-dasharray="60" stroke-dashoffset="60"/>
-          <path class="hub-line hub-line-ict" d="M 300,85 L 480,85" stroke="#5636C5" stroke-width="2.5" stroke-dasharray="180" stroke-dashoffset="180"/>
-
-          <!-- Nodes that fade in once lines complete -->
-          <circle cx="120" cy="85" r="9" class="hub-node hub-node-av" fill="#5636C5" opacity="0"/>
-          <circle cx="300" cy="25" r="9" class="hub-node hub-node-elv" fill="#285DBB" opacity="0"/>
-          <circle cx="480" cy="85" r="9" class="hub-node hub-node-ict" fill="#5636C5" opacity="0"/>
-
-          <!-- Center Master Hub Node -->
-          <circle cx="300" cy="85" r="15" class="hub-center" fill="url(#servicesHubGradient)"/>
-          <circle cx="300" cy="85" r="8" fill="#000000"/>
-
-          <!-- Node Labels -->
-          <text x="120" y="115" text-anchor="middle" class="hub-node-text text-av">AV SOLUTIONS</text>
-          <text x="300" y="13" text-anchor="middle" class="hub-node-text text-elv">ELV SYSTEMS</text>
-          <text x="480" y="115" text-anchor="middle" class="hub-node-text text-ict">ICT SOLUTIONS</text>
-
-          <defs>
-            <linearGradient id="servicesHubGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#5636C5"/>
-              <stop offset="100%" stop-color="#285DBB"/>
-            </linearGradient>
-          </defs>
-        </svg>
+  <div class="mobile-drawer" aria-label="Mobile Navigation">
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span>Home</span><span class="m-idx">01</span></a>
+      <a href="about.html"><span>About Us</span><span class="m-idx">02</span></a>
+      <a href="services.html" class="active"><span>Services</span><span class="m-idx">03</span></a>
+      <a href="amc.html"><span>AMC Services</span><span class="m-idx">04</span></a>
+      <a href="contact.html"><span>Contact Us</span><span class="m-idx">05</span></a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Get Started</a>
+      <div class="mobile-drawer-meta">
+        <a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a>
+        <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
-
-    </div>
-  </section>
-
-  <!-- Filter Toggle -->
-  <div class="services-toggle-container">
-    <div class="services-tabs">
-      <button class="tab-btn active" data-tab="av">AV Solutions</button>
-      <button class="tab-btn" data-tab="elv">ELV Systems</button>
-      <button class="tab-btn" data-tab="ict">ICT Infrastructure</button>
-      <button class="tab-btn" data-tab="automation">Smart Automation</button>
-      <button class="tab-btn" data-tab="security">Security Systems</button>
-      <button class="tab-btn" data-tab="specialized">Specialized Solutions</button>
     </div>
   </div>
 
-  <!-- Services Categories -->
-  <section class="section" style="padding-top: 0;">
-    <div class="container">
-      
-      <!-- ==================== AV SOLUTIONS ==================== -->
-      <div id="services-av" class="services-category-section active">
-        <div class="av-solutions-grid">
-          
-          <!-- 1. Video Wall -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">01 / AV Solutions</span>
-              <h3 class="av-title">Video Wall &amp; Digital Signage</h3>
-              <p>Ultra-narrow bezel LCD matrices and high-resolution indoor LED videowalls managed by centralized content servers, ideal for control rooms, public lobbies, and retail environments.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-av-videowall.jpg" alt="Video Wall Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+  <main>
 
-          <!-- 2. Projectors -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">02 / AV Solutions</span>
-              <h3 class="av-title">Projectors &amp; Screens</h3>
-              <p>High-lumens laser projectors, motorized ambient light rejecting (ALR) screens, and integrated projection-mapping setups for large lecture halls, meeting spaces, and auditoriums.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-av-projectors.jpg" alt="Projectors and Screens" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
+    <!-- ============ SERVICES HERO — ARCHITECTURAL CATALOG HEADER ============ -->
+    <section class="page-hero" style="padding-bottom: clamp(40px, 5vw, 64px);">
+      <div class="container">
+        <div class="section-intro" style="margin-bottom: 0;">
+          <div>
+            <span class="eyebrow">Service Portfolio</span>
+            <h1 class="display-xl">Infrastructure Integrations</h1>
           </div>
+          <p class="lead-copy">
+            Select a category below to explore our enterprise solutions in AV engineering, physical security ELV, and fiber/network ICT.
+          </p>
+        </div>
 
-          <!-- 3. Indoor & Outdoor LED -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">03 / AV Solutions</span>
-              <h3 class="av-title">Indoor &amp; Outdoor LED</h3>
-              <p>Weatherproof high-brightness outdoor LED banners and high-density fine pitch indoor displays for immersive branding, billboards, and architectural media installations.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-av-led.jpg" alt="LED Displays" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 4. Background Music -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">04 / AV Solutions</span>
-              <h3 class="av-title">Background Music (BGM) Systems</h3>
-              <p>Zoned multi-channel amplifiers, acoustic ceiling speakers, and smart scheduling systems that provide uniform audio distribution for hotels, retail corridors, and restaurants.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-av-bgm.jpg" alt="BGM Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 5. Public Address System -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">05 / AV Solutions</span>
-              <h3 class="av-title">Public Address &amp; Voice Alarm</h3>
-              <p>EN54-certified paging systems, emergency announcement matrices, and multi-zone distribution panels integrated with central fire-alarm controls for safety compliance.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-av-pa.jpg" alt="Public Address" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
+        <div class="page-hero-banner">
+          <img src="images/service-av-videowall.jpg" alt="Enterprise AV, ELV, and ICT Systems Integration Control Center">
         </div>
       </div>
+    </section>
 
-      <!-- ==================== ELV SYSTEMS ==================== -->
-      <div id="services-elv" class="services-category-section">
-        <div class="elv-systems-grid">
-          
-          <!-- 1. Gate Barrier -->
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">01</span>
-            <div class="elv-icon"><i data-lucide="log-in" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Gate Barriers &amp; Bollards</h3>
-              <p class="elv-card-desc">Motorized entrance boom gates, dynamic rising bollards, and loop coils detecting vehicle access paths.</p>
-              <a href="contact.html?service=gate_barrier" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <!-- 2. Video/Audio Intercom -->
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">02</span>
-            <div class="elv-icon"><i data-lucide="phone-call" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Video &amp; Audio Intercom</h3>
-              <p class="elv-card-desc">IP-based entry consoles, apartment display systems, and guard station monitoring hubs.</p>
-              <a href="contact.html?service=intercom" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <!-- 3. Queue Management -->
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">03</span>
-            <div class="elv-icon"><i data-lucide="users" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Queue Management Systems</h3>
-              <p class="elv-card-desc">Digital ticketing kiosks, client queue status monitors, and teller consoles optimizing medical and retail lobbies.</p>
-              <a href="contact.html?service=queue_management" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <!-- 4. Payment Kiosks -->
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">04</span>
-            <div class="elv-icon"><i data-lucide="credit-card" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Payment Kiosk Systems</h3>
-              <p class="elv-card-desc">Secure self-checkout units, digital registration terminals, and point-of-sale hardware terminals.</p>
-              <a href="contact.html?service=payment_kiosk" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <!-- 5. IPTV & Smart TV -->
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">05</span>
-            <div class="elv-icon"><i data-lucide="tv" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">IPTV &amp; Smart TV Solutions</h3>
-              <p class="elv-card-desc">Interactive television platforms for hotel rooms, hospitality portals, and remote command screen management.</p>
-              <a href="contact.html?service=iptv" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ==================== ICT SOLUTIONS ==================== -->
-      <div id="services-ict" class="services-category-section">
-        <div class="ict-solutions-layout">
-          
-          <!-- Animated Fiber Line (GSAP target) -->
-          <div class="ict-network-svg-container">
-            <svg width="100%" height="100%" viewBox="0 0 1000 1100" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-              <path class="ict-network-line" d="M 500,50 L 500,180 L 200,280 L 200,420 L 800,520 L 800,660 L 200,760 L 200,900 L 500,1050" stroke="url(#ictLineGradient)" stroke-width="2.5" stroke-linecap="round"/>
-              <defs>
-                <linearGradient id="ictLineGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#5636C5"/>
-                  <stop offset="50%" stop-color="#285DBB"/>
-                  <stop offset="100%" stop-color="#5636C5"/>
-                </linearGradient>
-              </defs>
-            </svg>
-          </div>
-
-          <!-- 4 Service Rows -->
-          <div class="ict-cards-container">
-            
-            <!-- 1. Structured Cabling -->
-            <div class="ict-solution-row">
-              <div class="glass-card ict-content-panel">
-                <div class="ict-icon"><i data-lucide="git-merge" style="width: 36px; height: 36px;"></i></div>
-                <h3>Structured Cabling Solutions</h3>
-                <p style="margin-bottom: 20px;">Category 6A and Category 7 copper termination, indoor/outdoor fiber backbone layouts, server rack patching designs, and certified cable reports ensuring long-term hardware support.</p>
-                <a href="contact.html?service=structured_cabling" class="btn btn-outline">Consult Cabling</a>
-              </div>
-              <div class="ict-visual-panel">
-                <div class="glass-card ict-visual-node">
-                  <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="20" cy="50" r="6" fill="#5636C5"/>
-                    <circle cx="80" cy="20" r="6" fill="#285DBB"/>
-                    <circle cx="80" cy="80" r="6" fill="#285DBB"/>
-                    <path d="M 20,50 Q 50,20 80,20 M 20,50 Q 50,80 80,80" stroke="#5636C5" stroke-width="2" fill="none"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <!-- 2. WiFi Solutions -->
-            <div class="ict-solution-row">
-              <div class="glass-card ict-content-panel">
-                <div class="ict-icon"><i data-lucide="wifi" style="width: 36px; height: 36px;"></i></div>
-                <h3>High-Density WiFi Solutions</h3>
-                <p style="margin-bottom: 20px;">Corporate wireless networks using standard WiFi 6 and WiFi 6E indoor access points, guest portals with authentication panels, and RF survey mapping optimizing coverages.</p>
-                <a href="contact.html?service=wifi_solutions" class="btn btn-outline">Consult WiFi</a>
-              </div>
-              <div class="ict-visual-panel">
-                <div class="glass-card ict-visual-node">
-                  <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="8" fill="#5636C5"/>
-                    <circle cx="50" cy="50" r="25" fill="none" stroke="#285DBB" stroke-width="1.5" stroke-dasharray="3"/>
-                    <circle cx="50" cy="50" r="40" fill="none" stroke="#5636C5" stroke-width="1.5"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <!-- 3. Networking & Switches -->
-            <div class="ict-solution-row">
-              <div class="glass-card ict-content-panel">
-                <div class="ict-icon"><i data-lucide="server" style="width: 36px; height: 36px;"></i></div>
-                <h3>Enterprise Networking &amp; Switches</h3>
-                <p style="margin-bottom: 20px;">High-capacity Managed layer 2/3 switches, secure business network gateways, virtual network (VLAN) allocations, and hardware firewalls protecting databases.</p>
-                <a href="contact.html?service=networking" class="btn btn-outline">Consult Switchboards</a>
-              </div>
-              <div class="ict-visual-panel">
-                <div class="glass-card ict-visual-node">
-                  <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="15" y="15" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
-                    <rect x="15" y="40" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
-                    <rect x="15" y="65" width="70" height="20" fill="none" stroke="#5636C5" stroke-width="1.5" rx="2"/>
-                    <circle cx="30" cy="25" r="3" fill="#285DBB"/>
-                    <circle cx="30" cy="50" r="3" fill="#285DBB"/>
-                    <circle cx="30" cy="75" r="3" fill="#285DBB"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-            <!-- 4. Custom Mounting, Enclosures & Racks -->
-            <div class="ict-solution-row">
-              <div class="glass-card ict-content-panel">
-                <div class="ict-icon"><i data-lucide="layers" style="width: 36px; height: 36px;"></i></div>
-                <h3>Custom Mounting, Enclosures &amp; Racks</h3>
-                <p style="margin-bottom: 20px;">Precision-engineered equipment racks, thermal-managed server enclosures, seismic-rated wall brackets, and bespoke architectural housing. Providing structured cable management, high-density hardware deployment, and optimized cooling for enterprise data rooms and comms closets.</p>
-                <a href="contact.html?service=custom_mounting" class="btn btn-outline">Consult Enclosures</a>
-              </div>
-              <div class="ict-visual-panel">
-                <div class="glass-card ict-visual-node">
-                  <svg width="150" height="150" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="25" y="12" width="50" height="76" rx="4" fill="none" stroke="#5636C5" stroke-width="2"/>
-                    <line x1="25" y1="28" x2="75" y2="28" stroke="#285DBB" stroke-width="1.5"/>
-                    <line x1="25" y1="44" x2="75" y2="44" stroke="#285DBB" stroke-width="1.5"/>
-                    <line x1="25" y1="60" x2="75" y2="60" stroke="#285DBB" stroke-width="1.5"/>
-                    <line x1="25" y1="76" x2="75" y2="76" stroke="#285DBB" stroke-width="1.5"/>
-                    <circle cx="33" cy="20" r="2.5" fill="#5636C5"/>
-                    <circle cx="43" cy="20" r="2.5" fill="#285DBB"/>
-                    <circle cx="33" cy="36" r="2.5" fill="#5636C5"/>
-                    <circle cx="43" cy="36" r="2.5" fill="#285DBB"/>
-                    <circle cx="33" cy="52" r="2.5" fill="#5636C5"/>
-                    <circle cx="43" cy="52" r="2.5" fill="#285DBB"/>
-                    <circle cx="33" cy="68" r="2.5" fill="#5636C5"/>
-                    <circle cx="43" cy="68" r="2.5" fill="#285DBB"/>
-                  </svg>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-
-      <!-- ==================== SMART AUTOMATION ==================== -->
-      <div id="services-automation" class="services-category-section">
-        <div class="av-solutions-grid">
-          
-          <!-- 1. Building Automation (BMS) -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">01 / Smart Automation</span>
-              <h3 class="av-title">Building Management Systems (BMS)</h3>
-              <p>Centralized platforms integrating HVAC controls, lighting loops, energy metrics, and emergency shutdown relays, designed to optimize building operations and sustainability.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-automation-bms.jpg" alt="Building Management Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 2. Smart Home Automation -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">02 / Smart Automation</span>
-              <h3 class="av-title">Smart Home Systems</h3>
-              <p>Premium smart residential integration linking multi-room music systems, remote door barriers, window shades, and climate controls into a unified tablet and mobile app.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-automation-home.jpg" alt="Smart Home Automation" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 3. Lighting & Climate Control -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">03 / Smart Automation</span>
-              <h3 class="av-title">Lighting &amp; Climate Integration</h3>
-              <p>Automated dimming panels, customized lighting profiles, and motorized thermostat controls operating seamlessly to reduce energy usage while providing customized comfort.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-automation-lighting.jpg" alt="Lighting & Climate Control" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 4. Electromechanical, Control & AMC -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">04 / Smart Automation</span>
-              <h3 class="av-title">Electromechanical, Control &amp; AMC</h3>
-              <p>End-to-end electromechanical control engineering and low-voltage automation panel fabrication, coupled with dedicated Annual Maintenance Contracts (AMC). We integrate PLCs, telemetry sensors, and automated motor controls with scheduled preventative servicing to ensure flawless reliability and zero downtime.</p>
-              <ul class="solution-card-features" style="margin-top: 18px; margin-bottom: 24px; list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 8px;">
-                <li style="display: flex; align-items: center; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 15px; height: 15px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0;"></i> <span><strong style="color: #fff;">Electromechanical Engineering:</strong> Low-voltage panels, motor control &amp; PLC automation</span></li>
-                <li style="display: flex; align-items: center; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 15px; height: 15px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0;"></i> <span><strong style="color: #fff;">Control Integration:</strong> SCADA/BMS interfaces &amp; automated telemetry diagnostics</span></li>
-                <li style="display: flex; align-items: center; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 15px; height: 15px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0;"></i> <span><strong style="color: #fff;">Dedicated AMC:</strong> Comprehensive preventative maintenance, calibration &amp; 24/7 SLA</span></li>
-              </ul>
-              <a href="amc.html" class="btn btn-outline" style="display: inline-flex;">Explore AMC Maintenance</a>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-automation-electromechanical.jpg" alt="Electromechanical, Control & AMC" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ==================== SECURITY SYSTEMS ==================== -->
-      <div id="services-security" class="services-category-section">
-        <div class="elv-systems-grid">
-          
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">01</span>
-            <div class="elv-icon"><i data-lucide="video" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">IP CCTV Surveillance</h3>
-              <p class="elv-card-desc">High-definition network IP cameras, Network Video Recorders (NVR), and smart AI analytics matrices for threat alerts.</p>
-              <a href="contact.html?service=cctv" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">02</span>
-            <div class="elv-icon"><i data-lucide="key-round" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Biometric Access Control</h3>
-              <p class="elv-card-desc">RFID lock integrations, biometric terminals, and cloud badge servers for enterprise personnel verification.</p>
-              <a href="contact.html?service=access_control" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">03</span>
-            <div class="elv-icon"><i data-lucide="clock" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">Time Attendance</h3>
-              <p class="elv-card-desc">Advanced facial-scan clock-in terminals integrated with central payroll and human resource managers.</p>
-              <a href="contact.html?service=time_attendance" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-          <div class="glass-card elv-card reveal-card">
-            <span class="elv-number">04</span>
-            <div class="elv-icon"><i data-lucide="scan-line" style="width: 32px; height: 32px;"></i></div>
-            <div>
-              <h3 class="elv-card-title">ANPR Systems</h3>
-              <p class="elv-card-desc">Automatic Number Plate Recognition camera channels linked with barrier relays for security parking entries.</p>
-              <a href="contact.html?service=anpr" class="elv-learn-more">Inquire Now <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <!-- ==================== SPECIALIZED SOLUTIONS ==================== -->
-      <div id="services-specialized" class="services-category-section">
-        <div class="av-solutions-grid">
-          
-          <!-- 1. Home Cinema Systems -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">01 / Specialized Solutions</span>
-              <h3 class="av-title">Home Cinema Systems</h3>
-              <p>Bespoke private theater designs combining architectural acoustic panels, Dolby Atmos surround sound, and high-lumens 4K laser projection systems for the ultimate media room experience.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-specialized-cinema.jpg" alt="Home Cinema Systems" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 2. Smart Classrooms -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">02 / Specialized Solutions</span>
-              <h3 class="av-title">Smart Classrooms</h3>
-              <p>Interactive display panels, interactive document cameras, localized sound reinforcement, and streamlined controls designed to enhance student engagement and collaborative learning.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-specialized-classroom.jpg" alt="Smart Classrooms" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 3. Video Conferencing & Hybrid Spaces -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">03 / Specialized Solutions</span>
-              <h3 class="av-title">Video Conferencing &amp; Hybrid Spaces</h3>
-              <p>Zoom Rooms and Microsoft Teams Rooms certified hardware, intelligent directional ceiling mic arrays, presenter-tracking cameras, and multi-display hubs for reliable corporate huddles.</p>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-specialized-video.jpg" alt="Video Conferencing Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 4. Golf Simulators -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">04 / Specialized Solutions</span>
-              <h3 class="av-title">Golf Simulators</h3>
-              <p>Turnkey commercial and residential indoor golf simulation environments engineered for ultimate realism and accuracy. We handle complete design, hardware procurement, software calibration, and architectural installation — seamlessly integrating launch tracking, impact projection, and bespoke acoustic enclosures.</p>
-              <ul class="solution-card-features" style="margin-top: 18px; margin-bottom: 24px; list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 10px;">
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">Projection Systems:</strong> High-lumen commercial 4K laser projectors with custom-tensioned impact screens and protective baffle enclosures.</div></li>
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">TrackMan &amp; Launch Monitor Integration:</strong> Dual-radar ball tracking, high-speed optical clubhead cameras, and enterprise simulator software suites.</div></li>
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">Room and Flooring Preparation:</strong> Shock-absorbent multi-layer subflooring, professional fairway hitting turf, putting cups, and custom acoustic side padding.</div></li>
-              </ul>
-              <a href="contact.html?service=golf_simulators" class="btn btn-primary" style="display: inline-flex;"><span>Request Golf Simulator Consultation</span> <i data-lucide="arrow-right"></i></a>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-specialized-golf.jpg" alt="Professional Golf Simulator Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 5. Acoustic & Interior Fit-Out -->
-          <div class="av-solution-item">
-            <div class="av-content">
-              <span class="av-indicator">05 / Specialized Solutions</span>
-              <h3 class="av-title">Acoustic &amp; Interior Fit-Out</h3>
-              <p>Architectural acoustic engineering and precision turnkey interior fit-outs tailored for executive boardrooms, luxury home cinemas, media lounges, and specialized presentation facilities. We provide complete acoustic modeling, material fabrication, and skilled structural installation.</p>
-              <ul class="solution-card-features" style="margin-top: 18px; margin-bottom: 24px; list-style: none; padding-left: 0; display: flex; flex-direction: column; gap: 10px;">
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">Acoustic Paneling:</strong> Fabric-wrapped absorption wall panels, grooved wood acoustic slats, and tuned low-frequency bass traps.</div></li>
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">Wood Flooring:</strong> Engineered hardwood, herringbone parquet, and acoustic underlayment systems engineered for impact sound isolation.</div></li>
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">False Ceiling:</strong> Acoustic gypsum plasterboard ceilings, floating sound baffles, and architectural perimeter cove lighting recesses.</div></li>
-                <li style="display: flex; align-items: flex-start; font-size: 0.9rem; color: var(--text-secondary);"><i data-lucide="check" style="width: 16px; height: 16px; color: var(--accent-blue); margin-right: 8px; flex-shrink: 0; margin-top: 3px;"></i> <div><strong style="color: #fff;">Light Partitions:</strong> High-performance sound-rated drywall demountable partitions and double-glazed acoustic glass partitions.</div></li>
-              </ul>
-              <a href="contact.html?service=interior_fitout" class="btn btn-outline" style="display: inline-flex;">Consult Acoustic Fit-Out</a>
-            </div>
-            <div class="av-mockup-wrapper">
-              <div class="av-mockup-card">
-                <div class="mockup-header">
-                  <span class="mockup-dot mockup-dot-red"></span>
-                  <span class="mockup-dot mockup-dot-yellow"></span>
-                  <span class="mockup-dot mockup-dot-green"></span>
-                </div>
-                <div class="mockup-body">
-                  <div class="mockup-img-placeholder">
-                    <img src="images/service-specialized-fitout.jpg" alt="Acoustic & Interior Fit-Out Solutions" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 2;" onerror="this.remove();">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- ============ FINAL CTA ============ -->
-  <section class="section final-cta" style="border-top: 1px solid #242424;">
-    <div class="container">
-      <div class="final-cta-card final-cta-content">
-        <div>
-          <h2 class="final-cta-title">Ready to Build Smarter Spaces?</h2>
-          <p class="final-cta-desc">Let's discuss how we can help you with the right technology solutions.</p>
-        </div>
-        <div class="final-cta-actions">
-          <a href="contact.html" class="btn btn-primary"><span>Get a Free Consultation</span> <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i></a>
-          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+    <!-- ============ STICKY UNDERLINE DISCIPLINE TABS ============ -->
+    <div class="services-nav-bar" role="tablist" aria-label="Service Categories">
+      <div class="container">
+        <div class="services-tab-list">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="av">AV Solutions</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="elv">ELV Systems</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="ict">ICT Infrastructure</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="automation">Smart Automation</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="security">Security Systems</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="specialized">Specialized Solutions</button>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
+    <!-- ============ SERVICES CATALOG CONTENT ============ -->
+    <section id="services-catalog" class="band band--no-border">
+      <div class="container">
+
+        <!-- ==================== 01. AV SOLUTIONS ==================== -->
+        <div id="services-av" class="services-category-section active" role="tabpanel">
+          <div class="editorial-service-rows">
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">01 / AV Solutions</span>
+                <h3>Video Wall &amp; Digital Signage</h3>
+                <p>Ultra-narrow bezel LCD matrices and high-resolution indoor LED videowalls managed by centralized content servers, ideal for control rooms, public lobbies, and retail environments.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-av-videowall.jpg" alt="Video Wall and Digital Signage Solutions">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">02 / AV Solutions</span>
+                <h3>Projectors &amp; Screens</h3>
+                <p>High-lumens laser projectors, motorized ambient light rejecting (ALR) screens, and integrated projection-mapping setups for large lecture halls, meeting spaces, and auditoriums.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-av-projectors.jpg" alt="Projectors and Screens" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">03 / AV Solutions</span>
+                <h3>Indoor &amp; Outdoor LED</h3>
+                <p>Weatherproof high-brightness outdoor LED banners and high-density fine pitch indoor displays for immersive branding, billboards, and architectural media installations.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-av-led.jpg" alt="Indoor and Outdoor LED Displays" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">04 / AV Solutions</span>
+                <h3>Background Music (BGM) Systems</h3>
+                <p>Zoned multi-channel amplifiers, acoustic ceiling speakers, and smart scheduling systems that provide uniform audio distribution for hotels, retail corridors, and restaurants.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-av-bgm.jpg" alt="Background Music Systems" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">05 / AV Solutions</span>
+                <h3>Public Address &amp; Voice Alarm</h3>
+                <p>EN54-certified paging systems, emergency announcement matrices, and multi-zone distribution panels integrated with central fire-alarm controls for safety compliance.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-av-pa.jpg" alt="Public Address and Voice Alarm Racks" loading="lazy">
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==================== 02. ELV SYSTEMS ==================== -->
+        <div id="services-elv" class="services-category-section" role="tabpanel">
+          <div class="category-lead-spread">
+            <div class="category-lead-photo">
+              <img src="images/service-elv.jpg" alt="ELV Systems Operations Desk" loading="lazy">
+            </div>
+            <div>
+              <span class="eyebrow">ELV Systems</span>
+              <h2 class="display-md" style="margin-bottom: 14px;">Extra Low Voltage Systems</h2>
+              <p>Extra Low Voltage integrations that keep your facility modern and managed.</p>
+            </div>
+          </div>
+
+          <div class="directory-ledger">
+            <article class="directory-row">
+              <span class="index-num">01</span>
+              <h3>Gate Barriers &amp; Bollards</h3>
+              <p>Motorized entrance boom gates, dynamic rising bollards, and loop coils detecting vehicle access paths.</p>
+              <a href="contact.html?service=gate_barrier" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">02</span>
+              <h3>Video &amp; Audio Intercom</h3>
+              <p>IP-based entry consoles, apartment display systems, and guard station monitoring hubs.</p>
+              <a href="contact.html?service=intercom" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">03</span>
+              <h3>Queue Management Systems</h3>
+              <p>Digital ticketing kiosks, client queue status monitors, and teller consoles optimizing medical and retail lobbies.</p>
+              <a href="contact.html?service=queue_management" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">04</span>
+              <h3>Payment Kiosk Systems</h3>
+              <p>Secure self-checkout units, digital registration terminals, and point-of-sale hardware terminals.</p>
+              <a href="contact.html?service=payment_kiosk" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">05</span>
+              <h3>IPTV &amp; Smart TV Solutions</h3>
+              <p>Interactive television platforms for hotel rooms, hospitality portals, and remote command screen management.</p>
+              <a href="contact.html?service=iptv" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==================== 03. ICT INFRASTRUCTURE ==================== -->
+        <div id="services-ict" class="services-category-section" role="tabpanel">
+          <div class="category-lead-spread">
+            <div>
+              <span class="eyebrow">ICT Infrastructure</span>
+              <h2 class="display-md" style="margin-bottom: 14px;">Enterprise Connectivity &amp; Hardware</h2>
+              <p>Enterprise-grade connectivity networks designed for high performance.</p>
+            </div>
+            <div class="category-lead-photo">
+              <img src="images/service-ict.jpg" alt="Enterprise Server Racks and Structured Fiber Cabling" loading="lazy">
+            </div>
+          </div>
+
+          <div class="directory-ledger">
+            <article class="directory-row">
+              <span class="index-num">01</span>
+              <h3>Structured Cabling Solutions</h3>
+              <p>Category 6A and Category 7 copper termination, indoor/outdoor fiber backbone layouts, server rack patching designs, and certified cable reports ensuring long-term hardware support.</p>
+              <a href="contact.html?service=structured_cabling" class="editorial-link"><span>Consult Cabling</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">02</span>
+              <h3>High-Density WiFi Solutions</h3>
+              <p>Corporate wireless networks using standard WiFi 6 and WiFi 6E indoor access points, guest portals with authentication panels, and RF survey mapping optimizing coverages.</p>
+              <a href="contact.html?service=wifi_solutions" class="editorial-link"><span>Consult WiFi</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">03</span>
+              <h3>Enterprise Networking &amp; Switches</h3>
+              <p>High-capacity Managed layer 2/3 switches, secure business network gateways, virtual network (VLAN) allocations, and hardware firewalls protecting databases.</p>
+              <a href="contact.html?service=networking" class="editorial-link"><span>Consult Switchboards</span><i data-lucide="arrow-right"></i></a>
+            </article>
+
+            <article class="directory-row">
+              <span class="index-num">04</span>
+              <h3>Custom Mounting, Enclosures &amp; Racks</h3>
+              <p>Precision-engineered equipment racks, thermal-managed server enclosures, seismic-rated wall brackets, and bespoke architectural housing. Providing structured cable management, high-density hardware deployment, and optimized cooling for enterprise data rooms and comms closets.</p>
+              <a href="contact.html?service=custom_mounting" class="editorial-link"><span>Consult Enclosures</span><i data-lucide="arrow-right"></i></a>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==================== 04. SMART AUTOMATION ==================== -->
+        <div id="services-automation" class="services-category-section" role="tabpanel">
+          <div class="editorial-service-rows">
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">01 / Smart Automation</span>
+                <h3>Building Management Systems (BMS)</h3>
+                <p>Centralized platforms integrating HVAC controls, lighting loops, energy metrics, and emergency shutdown relays, designed to optimize building operations and sustainability.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-automation-bms.jpg" alt="Building Management Systems Dashboard" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">02 / Smart Automation</span>
+                <h3>Smart Home Systems</h3>
+                <p>Premium smart residential integration linking multi-room music systems, remote door barriers, window shades, and climate controls into a unified tablet and mobile app.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-automation-home.jpg" alt="Smart Home Automation Wall Controller" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">03 / Smart Automation</span>
+                <h3>Lighting &amp; Climate Integration</h3>
+                <p>Automated dimming panels, customized lighting profiles, and motorized thermostat controls operating seamlessly to reduce energy usage while providing customized comfort.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-automation-lighting.jpg" alt="Lighting and Climate Control Wall Keypad" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">04 / Smart Automation</span>
+                <h3>Electromechanical, Control &amp; AMC</h3>
+                <p>End-to-end electromechanical control engineering and low-voltage automation panel fabrication, coupled with dedicated Annual Maintenance Contracts (AMC). We integrate PLCs, telemetry sensors, and automated motor controls with scheduled preventative servicing to ensure flawless reliability and zero downtime.</p>
+                <ul class="service-detail-specs">
+                  <li><strong>Electromechanical Engineering:</strong> Low-voltage panels, motor control &amp; PLC automation</li>
+                  <li><strong>Control Integration:</strong> SCADA/BMS interfaces &amp; automated telemetry diagnostics</li>
+                  <li><strong>Dedicated AMC:</strong> Comprehensive preventative maintenance, calibration &amp; 24/7 SLA</li>
+                </ul>
+                <a href="amc.html" class="btn btn-outline">
+                  <span>Explore AMC Maintenance</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-automation-electromechanical.jpg" alt="Electromechanical Control Panels and Telemetry Facility" loading="lazy">
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- ==================== 05. SECURITY SYSTEMS ==================== -->
+        <div id="services-security" class="services-category-section" role="tabpanel">
+          <div class="category-lead-spread">
+            <div class="category-lead-photo">
+              <img src="images/service-security.jpg" alt="Enterprise IP CCTV and Security Monitoring Corridor" loading="lazy">
+            </div>
+            <div>
+              <span class="eyebrow">Security Systems</span>
+              <h2 class="display-md" style="margin-bottom: 14px;">Certified Security Infrastructure</h2>
+              <p>Certified security infrastructure delivering total peace of mind.</p>
+            </div>
+          </div>
+
+          <div class="swiss-grid-2">
+            <article class="swiss-cell">
+              <div>
+                <span class="index-num">01</span>
+                <h3 style="margin: 12px 0 10px;">IP CCTV Surveillance</h3>
+                <p>High-definition network IP cameras, Network Video Recorders (NVR), and smart AI analytics matrices for threat alerts.</p>
+              </div>
+              <div>
+                <a href="contact.html?service=cctv" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="swiss-cell">
+              <div>
+                <span class="index-num">02</span>
+                <h3 style="margin: 12px 0 10px;">Biometric Access Control</h3>
+                <p>RFID lock integrations, biometric terminals, and cloud badge servers for enterprise personnel verification.</p>
+              </div>
+              <div>
+                <a href="contact.html?service=access_control" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="swiss-cell">
+              <div>
+                <span class="index-num">03</span>
+                <h3 style="margin: 12px 0 10px;">Time Attendance</h3>
+                <p>Advanced facial-scan clock-in terminals integrated with central payroll and human resource managers.</p>
+              </div>
+              <div>
+                <a href="contact.html?service=time_attendance" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+            </article>
+
+            <article class="swiss-cell">
+              <div>
+                <span class="index-num">04</span>
+                <h3 style="margin: 12px 0 10px;">ANPR Systems</h3>
+                <p>Automatic Number Plate Recognition camera channels linked with barrier relays for security parking entries.</p>
+              </div>
+              <div>
+                <a href="contact.html?service=anpr" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==================== 06. SPECIALIZED SOLUTIONS ==================== -->
+        <div id="services-specialized" class="services-category-section" role="tabpanel">
+          <div class="editorial-service-rows">
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">01 / Specialized Solutions</span>
+                <h3>Home Cinema Systems</h3>
+                <p>Bespoke private theater designs combining architectural acoustic panels, Dolby Atmos surround sound, and high-lumens 4K laser projection systems for the ultimate media room experience.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-specialized-cinema.jpg" alt="Home Cinema Systems" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">02 / Specialized Solutions</span>
+                <h3>Smart Classrooms</h3>
+                <p>Interactive display panels, interactive document cameras, localized sound reinforcement, and streamlined controls designed to enhance student engagement and collaborative learning.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-specialized-classroom.jpg" alt="Smart Classrooms" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">03 / Specialized Solutions</span>
+                <h3>Video Conferencing &amp; Hybrid Spaces</h3>
+                <p>Zoom Rooms and Microsoft Teams Rooms certified hardware, intelligent directional ceiling mic arrays, presenter-tracking cameras, and multi-display hubs for reliable corporate huddles.</p>
+                <a href="contact.html" class="editorial-link"><span>Inquire Now</span><i data-lucide="arrow-right"></i></a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-specialized-video.jpg" alt="Video Conferencing and Hybrid Spaces" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row editorial-service-row--reverse">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">04 / Specialized Solutions</span>
+                <h3>Golf Simulators</h3>
+                <p>Turnkey commercial and residential indoor golf simulation environments engineered for ultimate realism and accuracy. We handle complete design, hardware procurement, software calibration, and architectural installation — seamlessly integrating launch tracking, impact projection, and bespoke acoustic enclosures.</p>
+                <ul class="service-detail-specs">
+                  <li><strong>Projection Systems:</strong> High-lumen commercial 4K laser projectors with custom-tensioned impact screens and protective baffle enclosures.</li>
+                  <li><strong>TrackMan &amp; Launch Monitor Integration:</strong> Dual-radar ball tracking, high-speed optical clubhead cameras, and enterprise simulator software suites.</li>
+                  <li><strong>Room and Flooring Preparation:</strong> Shock-absorbent multi-layer subflooring, professional fairway hitting turf, putting cups, and custom acoustic side padding.</li>
+                </ul>
+                <a href="contact.html?service=golf_simulators" class="btn btn-primary">
+                  <span>Request Golf Simulator Consultation</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-specialized-golf.jpg" alt="Professional Golf Simulator Solutions" loading="lazy">
+              </div>
+            </article>
+
+            <article class="editorial-service-row">
+              <div class="service-row-copy">
+                <span class="service-row-kicker">05 / Specialized Solutions</span>
+                <h3>Acoustic &amp; Interior Fit-Out</h3>
+                <p>Architectural acoustic engineering and precision turnkey interior fit-outs tailored for executive boardrooms, luxury home cinemas, media lounges, and specialized presentation facilities. We provide complete acoustic modeling, material fabrication, and skilled structural installation.</p>
+                <ul class="service-detail-specs">
+                  <li><strong>Acoustic Paneling:</strong> Fabric-wrapped absorption wall panels, grooved wood acoustic slats, and tuned low-frequency bass traps.</li>
+                  <li><strong>Wood Flooring:</strong> Engineered hardwood, herringbone parquet, and acoustic underlayment systems engineered for impact sound isolation.</li>
+                  <li><strong>False Ceiling:</strong> Acoustic gypsum plasterboard ceilings, floating sound baffles, and architectural perimeter cove lighting recesses.</li>
+                  <li><strong>Light Partitions:</strong> High-performance sound-rated drywall demountable partitions and double-glazed acoustic glass partitions.</li>
+                </ul>
+                <a href="contact.html?service=interior_fitout" class="btn btn-outline">
+                  <span>Consult Acoustic Fit-Out</span>
+                  <i data-lucide="arrow-right"></i>
+                </a>
+              </div>
+              <div class="service-row-media">
+                <img src="images/service-specialized-fitout.jpg" alt="Acoustic and Interior Fit-Out Solutions" loading="lazy">
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="closing-cta">
+      <div class="container">
+        <div class="closing-cta-inner reveal-up">
+          <div>
+            <h2 class="display-lg">Ready to Build Smarter Spaces?</h2>
+            <p class="lead-copy">Let's discuss how we can help you with the right technology solutions.</p>
+          </div>
+          <div class="closing-cta-actions">
+            <a href="contact.html" class="btn btn-primary">
+              <span>Get a Free Consultation</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ GLOBAL FOOTER ============ -->
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="logo-link footer-brand-logo" aria-label="Nexora Global">
-            <div class="logo-img-wrapper">
-              <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-            </div>
+        <div>
+          <a href="index.html" class="brand-link" aria-label="Nexora Global">
+            <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo" style="height: 28px;">
           </a>
-          <p class="footer-brand-tagline">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
+          <p class="footer-brand-desc">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
           <!-- DEMO SOCIAL LINKS — centralized in js/site-config.js -->
-          <div class="footer-socials" aria-label="Social Media">
-            <a href="#linkedin-demo" data-site-social="linkedin" class="social-btn" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#instagram-demo" data-site-social="instagram" class="social-btn" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="#facebook-demo" data-site-social="facebook" class="social-btn" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-            <a href="#x-demo" data-site-social="x" class="social-btn" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-            <a href="#youtube-demo" data-site-social="youtube" class="social-btn" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#facebook-demo" data-site-social="facebook" class="social-link" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#x-demo" data-site-social="x" class="social-link" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#youtube-demo" data-site-social="youtube" class="social-link" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
           </div>
         </div>
 
-        <div class="footer-column">
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="index.html">Home</a></li>
-            <li class="footer-link"><a href="about.html">About Us</a></li>
-            <li class="footer-link"><a href="services.html">Services</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
-            <li class="footer-link"><a href="contact.html">Contact Us</a></li>
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
 
-        <div class="footer-column">
-          <h4>Solutions</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="services.html?tab=av">AV Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=elv">ELV Systems</a></li>
-            <li class="footer-link"><a href="services.html?tab=ict">ICT Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=specialized">Specialized Solutions</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
+        <div>
+          <h4 class="footer-col-title">Solutions</h4>
+          <ul class="footer-nav">
+            <li><a href="services.html?tab=av">AV Solutions</a></li>
+            <li><a href="services.html?tab=elv">ELV Systems</a></li>
+            <li><a href="services.html?tab=ict">ICT Solutions</a></li>
+            <li><a href="services.html?tab=specialized">Specialized Solutions</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
           </ul>
         </div>
 
-        <div class="footer-column">
-          <h4>Contact</h4>
-          <ul class="footer-links footer-contact-list">
-            <!-- CONFIRMED PHONE & WHATSAPP -->
-            <li class="footer-link"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
-            <li class="footer-link"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+        <div>
+          <h4 class="footer-col-title">Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
+            <li class="footer-contact-item"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
             <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
+            <li class="footer-contact-item"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
             <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
+            <li class="footer-contact-item"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
         <p>&copy; <span id="footer-year">2026</span> Nexora Global. All rights reserved.</p>
-        <div class="footer-bottom-links">
-          <a href="#" class="footer-bottom-link">Privacy Policy</a>
-          <a href="#" class="footer-bottom-link">Terms of Service</a>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/site-config.js?v=7.0"></script>
-  <script src="js/main.js?v=7.0"></script>
-  <script src="js/animations.js?v=7.0"></script>
-  <script src="js/services.js?v=7.0"></script>
-  <script>
-    lucide.createIcons();
-  </script>
+  <script src="js/site-config.js?v=8.0"></script>
+  <script src="js/main.js?v=8.0"></script>
+  <script src="js/animations.js?v=8.0"></script>
+  <script src="js/services.js?v=8.0"></script>
+  <script>if (typeof lucide !== 'undefined') lucide.createIcons();</script>
 </body>
 </html>

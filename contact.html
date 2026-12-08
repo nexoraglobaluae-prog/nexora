@@ -5,263 +5,262 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact Us — Nexora Global</title>
   <meta name="description" content="Get in touch with Nexora Global. Inquire about AV, ELV, and ICT integration services or request an AMC maintenance estimate.">
-  <link rel="stylesheet" href="css/style.css?v=7.0">
-  <style>
-    .dark-map-iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-      filter: grayscale(1) invert(0.92) contrast(1.1) opacity(0.8);
-      transition: var(--transition-normal);
-    }
-    .map-embed-wrapper:hover .dark-map-iframe {
-      filter: grayscale(0.5) invert(0.9) contrast(1) opacity(0.9);
-    }
-  </style>
+  <link rel="stylesheet" href="css/style.css?v=8.0">
 </head>
 <body>
 
-  <div class="background-canvas"></div>
-  <div class="aurora-glow aurora-1"></div>
-  <div class="aurora-glow aurora-2"></div>
-  <div class="hexagon-grid"></div>
-
-  <!-- Navigation -->
-  <header class="navbar">
-    <div class="container">
-      <a href="index.html" class="logo-link" aria-label="Nexora Global">
-        <div class="logo-img-wrapper">
-          <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-        </div>
+  <!-- ============ GLOBAL HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Nexora Global">
+        <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo">
       </a>
-      <nav class="nav-menu-wrapper">
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Home</a></li>
-          <li><a href="about.html" class="nav-link">About Us</a></li>
-          <li><a href="services.html" class="nav-link">Services</a></li>
-          <li><a href="amc.html" class="nav-link">AMC Services</a></li>
-          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="amc.html" class="nav-link">AMC Services</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active">Contact Us</a></li>
         </ul>
       </nav>
-      <button class="nav-toggle" aria-label="Toggle Navigation">
-        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+
+      <a href="contact.html" class="btn btn-primary header-cta">Get Started</a>
+
+      <button class="nav-toggle" type="button" aria-label="Toggle Navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
       </button>
-      <a href="contact.html" class="btn btn-primary nav-cta-btn"><span>Get Started</span></a>
     </div>
   </header>
 
-  <!-- ============ CONTACT HERO ============ -->
-  <section class="contact-hero">
-    <div class="container" style="position: relative; z-index: 1;">
-      <span class="section-badge">Get in Touch</span>
-      <h1 style="margin-bottom: 20px;">Let's Build<br><span class="gradient-text">Something Great</span></h1>
-      <p style="max-width: 520px; margin: 0 auto;">Tell us about your project. Our team will get back to you within 24 hours.</p>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT LAYOUT ============ -->
-  <section class="section" style="padding-top: 24px;">
-    <div class="container contact-layout">
-      
-      <!-- Left: Form -->
-      <div class="glass-card contact-form-card reveal-card">
-        <div class="contact-signal-wrapper">
-          <svg viewBox="0 0 100 100" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path class="signal-piece signal-left" d="M 50,15 L 20,32 L 20,68" stroke="#5636C5" stroke-width="3.5" stroke-linecap="round"/>
-            <path class="signal-piece signal-right" d="M 50,15 L 80,32 L 80,68" stroke="#285DBB" stroke-width="3.5" stroke-linecap="round"/>
-            <polygon class="signal-piece signal-core" points="50,30 32,65 50,55 68,65" fill="none" stroke="#5636C5" stroke-width="2.5" stroke-linejoin="round" opacity="0.3"/>
-          </svg>
-        </div>
-
-        <h2 style="margin-bottom: 28px; text-align: center; font-size: 1.5rem;">Send a Message</h2>
-        
-        <form id="nexora-contact-form">
-          <div class="form-group-row">
-            <div class="form-group">
-              <label for="form-name" class="form-label">Full Name *</label>
-              <input type="text" id="form-name" name="fullName" class="form-input" placeholder="John Doe" required>
-            </div>
-            <div class="form-group">
-              <label for="form-company" class="form-label">Company Name</label>
-              <input type="text" id="form-company" name="companyName" class="form-input" placeholder="Your Organization">
-            </div>
-          </div>
-
-          <div class="form-group-row">
-            <div class="form-group">
-              <label for="form-email" class="form-label">Email Address *</label>
-              <input type="email" id="form-email" name="email" class="form-input" placeholder="john@company.com" required>
-            </div>
-            <div class="form-group">
-              <label for="form-phone" class="form-label">Phone Number *</label>
-              <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="+971 50 756 2756" required>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="form-interest" class="form-label">Service Interested In *</label>
-            <select id="form-interest" name="service" class="form-select" required>
-              <option value="" disabled selected>Select service domain</option>
-              <option value="av_solutions">AV Solutions</option>
-              <option value="elv_systems">ELV Systems</option>
-              <option value="ict_solutions">ICT Infrastructure</option>
-              <option value="smart_automation">Smart Automation &amp; Control</option>
-              <option value="security_systems">Security Systems</option>
-              <option value="specialized_solutions">Specialized Solutions (Golf / Fit-Out)</option>
-              <option value="amc_contracts">Annual Maintenance (AMC)</option>
-              <option value="general_inquiry">General Inquiry</option>
-            </select>
-          </div>
-
-          <div class="form-group">
-            <label for="form-message" class="form-label">Message *</label>
-            <textarea id="form-message" name="message" class="form-textarea" placeholder="Please describe your technology requirements..." required></textarea>
-          </div>
-
-          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; padding: 15px; font-size: 0.95rem;">
-            <span>Submit Enquiry</span> <i data-lucide="send" style="width: 16px; height: 16px;"></i>
-          </button>
-
-          <p class="form-backend-note">
-            Backend email integration is currently pending. For immediate assistance, call or WhatsApp us at
-            <a href="tel:+971507562756" data-site-phone style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 3px;">+971 50 756 2756</a>.
-          </p>
-
-          <div id="contact-form-status" class="form-status-box" role="status" aria-live="polite" hidden></div>
-        </form>
+  <div class="mobile-drawer" aria-label="Mobile Navigation">
+    <nav class="mobile-nav-links">
+      <a href="index.html"><span>Home</span><span class="m-idx">01</span></a>
+      <a href="about.html"><span>About Us</span><span class="m-idx">02</span></a>
+      <a href="services.html"><span>Services</span><span class="m-idx">03</span></a>
+      <a href="amc.html"><span>AMC Services</span><span class="m-idx">04</span></a>
+      <a href="contact.html" class="active"><span>Contact Us</span><span class="m-idx">05</span></a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="contact.html" class="btn btn-primary" style="width: 100%;">Get Started</a>
+      <div class="mobile-drawer-meta">
+        <a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a>
+        <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
+    </div>
+  </div>
 
-      <!-- Right: Contact Info -->
-      <div class="contact-info-panel fade-up-trigger">
-        <div class="info-cards-list">
-          <!-- CONFIRMED PHONE & WHATSAPP -->
-          <div class="glass-card info-card">
-            <div class="info-card-icon"><i data-lucide="phone" style="width: 18px; height: 18px;"></i></div>
-            <div class="info-card-text">
-              <h4>Phone / WhatsApp</h4>
-              <a href="tel:+971507562756" data-site-phone class="info-card-link">+971 50 756 2756</a>
-              <div class="info-card-actions">
-                <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer" class="contact-whatsapp-btn">
-                  <i data-lucide="message-circle" style="width: 15px; height: 15px;"></i>
+  <main>
+
+    <!-- ============ CONTACT HERO ============ -->
+    <section class="page-hero" style="padding-bottom: 48px;">
+      <div class="container">
+        <span class="eyebrow">Get in Touch</span>
+        <h1 class="display-xl" style="margin-bottom: 20px;">
+          Let's Build
+          <span class="hero-headline-accent">Something Great</span>
+        </h1>
+        <p class="lead-copy" style="max-width: 560px;">
+          Tell us about your project. Our team will get back to you within 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT DIRECTORY & ENQUIRY STUDIO ============ -->
+    <section class="band" style="padding-top: clamp(48px, 6vw, 80px);">
+      <div class="container">
+        <div class="contact-editorial-grid">
+
+          <!-- Left: Direct Contact Directory -->
+          <div class="contact-directory reveal-up">
+            <!-- CONFIRMED PHONE & WHATSAPP -->
+            <div class="contact-channel">
+              <span class="contact-channel-label">Phone / WhatsApp</span>
+              <a href="tel:+971507562756" data-site-phone class="contact-channel-value">+971 50 756 2756</a>
+              <div class="contact-channel-sub">
+                <a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer" class="editorial-link">
                   <span>Chat on WhatsApp</span>
+                  <i data-lucide="arrow-right"></i>
                 </a>
+              </div>
+            </div>
+
+            <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
+            <div class="contact-channel">
+              <span class="contact-channel-label">Email</span>
+              <a href="mailto:info@nexoraglobal.example" data-site-email class="contact-channel-value">info@nexoraglobal.example</a>
+            </div>
+
+            <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
+            <div class="contact-channel">
+              <span class="contact-channel-label">Office Address</span>
+              <p data-site-address class="contact-channel-value" style="font-size: 1.05rem;">Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</p>
+            </div>
+
+            <!-- DEMO SOCIAL MEDIA LINKS (centralized in js/site-config.js) -->
+            <div class="contact-channel">
+              <span class="contact-channel-label">Social Media</span>
+              <div class="social-links" aria-label="Social Media">
+                <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+                <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                <a href="#facebook-demo" data-site-social="facebook" class="social-link" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="#x-demo" data-site-social="x" class="social-link" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                <a href="#youtube-demo" data-site-social="youtube" class="social-link" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
               </div>
             </div>
           </div>
 
-          <!-- DEMO EMAIL PLACEHOLDER (Update in js/site-config.js) -->
-          <div class="glass-card info-card">
-            <div class="info-card-icon"><i data-lucide="mail" style="width: 18px; height: 18px;"></i></div>
-            <div class="info-card-text">
-              <h4>Email</h4>
-              <a href="mailto:info@nexoraglobal.example" data-site-email class="info-card-link">info@nexoraglobal.example</a>
-            </div>
+          <!-- Right: Enquiry Form -->
+          <div class="contact-form-panel reveal-up">
+            <h2>Send a Message</h2>
+
+            <form id="nexora-contact-form">
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="form-name" class="form-label">Full Name *</label>
+                  <input type="text" id="form-name" name="fullName" class="form-input" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="form-company" class="form-label">Company Name</label>
+                  <input type="text" id="form-company" name="companyName" class="form-input" placeholder="Your Organization">
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="form-email" class="form-label">Email Address *</label>
+                  <input type="email" id="form-email" name="email" class="form-input" placeholder="john@company.com" required>
+                </div>
+                <div class="form-group">
+                  <label for="form-phone" class="form-label">Phone Number *</label>
+                  <input type="tel" id="form-phone" name="phone" class="form-input" placeholder="+971 50 756 2756" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="form-interest" class="form-label">Service Interested In *</label>
+                <select id="form-interest" name="service" class="form-select" required>
+                  <option value="" disabled selected>Select service domain</option>
+                  <option value="av_solutions">AV Solutions</option>
+                  <option value="elv_systems">ELV Systems</option>
+                  <option value="ict_solutions">ICT Infrastructure</option>
+                  <option value="smart_automation">Smart Automation &amp; Control</option>
+                  <option value="security_systems">Security Systems</option>
+                  <option value="specialized_solutions">Specialized Solutions (Golf / Fit-Out)</option>
+                  <option value="amc_contracts">Annual Maintenance (AMC)</option>
+                  <option value="general_inquiry">General Inquiry</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message *</label>
+                <textarea id="form-message" name="message" class="form-textarea" placeholder="Please describe your technology requirements..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Submit Enquiry</span>
+                <i data-lucide="arrow-right"></i>
+              </button>
+
+              <p class="form-backend-note">
+                Backend email integration is currently pending. For immediate assistance, call or WhatsApp us at
+                <a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a>.
+              </p>
+
+              <div id="contact-form-status" class="form-status-box" role="status" aria-live="polite" hidden></div>
+            </form>
           </div>
 
-          <!-- DEMO ADDRESS PLACEHOLDER (Update in js/site-config.js) -->
-          <div class="glass-card info-card">
-            <div class="info-card-icon"><i data-lucide="map-pin" style="width: 18px; height: 18px;"></i></div>
-            <div class="info-card-text">
-              <h4>Office Address</h4>
-              <p data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</p>
-            </div>
-          </div>
         </div>
 
-        <!-- Social Media Links (DEMO PLACEHOLDERS — centralized in js/site-config.js) -->
-        <div class="contact-socials-card">
-          <h4>Connect With Us</h4>
-          <div class="footer-socials" aria-label="Social Media">
-            <a href="#linkedin-demo" data-site-social="linkedin" class="social-btn" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#instagram-demo" data-site-social="instagram" class="social-btn" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="#facebook-demo" data-site-social="facebook" class="social-btn" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-            <a href="#x-demo" data-site-social="x" class="social-btn" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-            <a href="#youtube-demo" data-site-social="youtube" class="social-btn" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
-          </div>
-        </div>
-
-        <div class="map-embed-wrapper">
-          <iframe 
+        <!-- Full-Width Monochrome Architectural Map -->
+        <div class="contact-map-band reveal-up">
+          <iframe
             title="Business Bay, Dubai Map (Demo Location)"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14441.482041553874!2d55.2602089!3d25.1850095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f682def25f457%3A0x3dd4c4097970950e!2sBusiness%20Bay%20-%20Dubai!5e0!3m2!1sen!2sae!4v1718873000000!5m2!1sen!2sae" 
-            class="dark-map-iframe" 
-            allowfullscreen="" 
-            loading="lazy" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14441.482041553874!2d55.2602089!3d25.1850095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f682def25f457%3A0x3dd4c4097970950e!2sBusiness%20Bay%20-%20Dubai!5e0!3m2!1sen!2sae!4v1718873000000!5m2!1sen!2sae"
+            class="dark-map-iframe"
+            allowfullscreen=""
+            loading="lazy"
             referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
+  </main>
+
+  <!-- ============ GLOBAL FOOTER ============ -->
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="logo-link footer-brand-logo" aria-label="Nexora Global">
-            <div class="logo-img-wrapper">
-              <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="site-logo">
-            </div>
+        <div>
+          <a href="index.html" class="brand-link" aria-label="Nexora Global">
+            <img src="logo/nexora-logo-dark.png" alt="Nexora Global" class="brand-logo" style="height: 28px;">
           </a>
-          <p class="footer-brand-tagline">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
+          <p class="footer-brand-desc">System Integrators &amp; Service Providers in UAE. Premium AV, ELV, and ICT solutions for every environment.</p>
           <!-- DEMO SOCIAL LINKS — centralized in js/site-config.js -->
-          <div class="footer-socials" aria-label="Social Media">
-            <a href="#linkedin-demo" data-site-social="linkedin" class="social-btn" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
-            <a href="#instagram-demo" data-site-social="instagram" class="social-btn" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-            <a href="#facebook-demo" data-site-social="facebook" class="social-btn" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
-            <a href="#x-demo" data-site-social="x" class="social-btn" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
-            <a href="#youtube-demo" data-site-social="youtube" class="social-btn" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
+          <div class="social-links" aria-label="Social Media">
+            <a href="#linkedin-demo" data-site-social="linkedin" class="social-link" aria-label="LinkedIn (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+            <a href="#instagram-demo" data-site-social="instagram" class="social-link" aria-label="Instagram (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="#facebook-demo" data-site-social="facebook" class="social-link" aria-label="Facebook (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="#x-demo" data-site-social="x" class="social-link" aria-label="X (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+            <a href="#youtube-demo" data-site-social="youtube" class="social-link" aria-label="YouTube (Demo Link)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg></a>
           </div>
         </div>
-        <div class="footer-column">
-          <h4>Quick Links</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="index.html">Home</a></li>
-            <li class="footer-link"><a href="about.html">About Us</a></li>
-            <li class="footer-link"><a href="services.html">Services</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
-            <li class="footer-link"><a href="contact.html">Contact Us</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Quick Links</h4>
+          <ul class="footer-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
-        <div class="footer-column">
-          <h4>Solutions</h4>
-          <ul class="footer-links">
-            <li class="footer-link"><a href="services.html?tab=av">AV Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=elv">ELV Systems</a></li>
-            <li class="footer-link"><a href="services.html?tab=ict">ICT Solutions</a></li>
-            <li class="footer-link"><a href="services.html?tab=specialized">Specialized Solutions</a></li>
-            <li class="footer-link"><a href="amc.html">AMC Services</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Solutions</h4>
+          <ul class="footer-nav">
+            <li><a href="services.html?tab=av">AV Solutions</a></li>
+            <li><a href="services.html?tab=elv">ELV Systems</a></li>
+            <li><a href="services.html?tab=ict">ICT Solutions</a></li>
+            <li><a href="services.html?tab=specialized">Specialized Solutions</a></li>
+            <li><a href="amc.html">AMC Services</a></li>
           </ul>
         </div>
-        <div class="footer-column">
-          <h4>Contact</h4>
-          <ul class="footer-links footer-contact-list">
-            <!-- CONFIRMED PHONE & WHATSAPP -->
-            <li class="footer-link"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
-            <li class="footer-link"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
+
+        <div>
+          <h4 class="footer-col-title">Contact</h4>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item"><i data-lucide="phone"></i><a href="tel:+971507562756" data-site-phone>+971 50 756 2756</a></li>
+            <li class="footer-contact-item"><i data-lucide="message-circle"></i><a href="https://wa.me/971507562756" data-site-whatsapp target="_blank" rel="noopener noreferrer">WhatsApp Support</a></li>
             <!-- DEMO EMAIL PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
+            <li class="footer-contact-item"><i data-lucide="mail"></i><a href="mailto:info@nexoraglobal.example" data-site-email>info@nexoraglobal.example</a></li>
             <!-- DEMO ADDRESS PLACEHOLDER (replace in js/site-config.js) -->
-            <li class="footer-link"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
+            <li class="footer-contact-item"><i data-lucide="map-pin"></i><span data-site-address>Office 000, Business Centre, Business Bay, Dubai, United Arab Emirates.</span></li>
           </ul>
         </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; <span id="footer-year">2026</span> Nexora Global. All rights reserved.</p>
-        <div class="footer-bottom-links"><a href="#" class="footer-bottom-link">Privacy Policy</a><a href="#" class="footer-bottom-link">Terms of Service</a></div>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
-  <script src="js/site-config.js?v=7.0"></script>
-  <script src="js/main.js?v=7.0"></script>
-  <script src="js/animations.js?v=7.0"></script>
+  <script src="js/site-config.js?v=8.0"></script>
+  <script src="js/main.js?v=8.0"></script>
+  <script src="js/animations.js?v=8.0"></script>
   <script>
-    lucide.createIcons();
+    if (typeof lucide !== 'undefined') lucide.createIcons();
     window.addEventListener('DOMContentLoaded', () => {
       const urlParams = new URLSearchParams(window.location.search);
       const serviceParam = urlParams.get('service');
