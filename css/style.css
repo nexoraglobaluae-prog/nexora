@@ -2697,11 +2697,22 @@ a.contact-info-val:hover {
 }
 
 .footer-brand-desc {
-  margin: 20px 0 24px;
+  margin: 20px 0 14px;
   font-size: 0.88rem;
   color: var(--text-secondary);
   max-width: 310px;
   line-height: 1.7;
+}
+
+.footer-legal-name {
+  margin: 0 0 22px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.78);
+  max-width: 310px;
+  text-wrap: balance;
 }
 
 .footer-col-title {
@@ -3497,7 +3508,14 @@ textarea:focus-visible {
 
   .footer-brand-desc {
     max-width: none;
-    margin: 16px 0 20px;
+    margin: 16px 0 12px;
+  }
+
+  .footer-legal-name {
+    max-width: 340px;
+    margin: 0 0 20px;
+    font-size: 0.7rem;
+    letter-spacing: 0.07em;
   }
 
   .social-link {
